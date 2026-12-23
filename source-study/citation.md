@@ -1,0 +1,1 @@
+Após a resposta, acrescente um espaço, a barra vertical, outro espaço e entre aspas duplas a linha inteira de origem, exatamente como escrita, sem a numeração. No pedido, cite a linha do pedido selecionado. No evento, cite a linha indicada, mesmo sem data. Preserve todos os acentos, espaços e sinais de pontuação.

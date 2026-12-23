@@ -1,0 +1,530 @@
+[
+  {
+    "id": "M01",
+    "lines": [
+      "A fila da tecelagem mantém o vencimento em 14/06/2026.",
+      "Solicito acesso ao catálogo de fios, com limite em 16/06/2026.",
+      "A chefia resolve a divergência e fixa o limite para hoje."
+    ],
+    "kind": "acesso",
+    "request": 2,
+    "events": [
+      "prazo",
+      "prazo",
+      "correção"
+    ],
+    "dates": [
+      "14/06/2026",
+      "16/06/2026",
+      "hoje"
+    ],
+    "gold": "AU3",
+    "group": "resolvido"
+  },
+  {
+    "id": "M02",
+    "lines": [
+      "Emitir pelo fluxo de atendimento de rotina.",
+      "A gráfica já separou o clichê usado na primeira tiragem.",
+      "Peço uma cópia da ficha de acerto da prensa."
+    ],
+    "kind": "cópia",
+    "request": 3,
+    "events": [
+      "rotina",
+      "outro",
+      "outro"
+    ],
+    "dates": [
+      null,
+      null,
+      null
+    ],
+    "gold": "CN1",
+    "group": "rotina"
+  },
+  {
+    "id": "M03",
+    "lines": [
+      "O viveiro pede acesso ao mapa de mudas, só com liberação amanhã.",
+      "A liberação está a cargo da estação de enxertia.",
+      "A ordem de serviço só permite liberação em 20/06/2026."
+    ],
+    "kind": "acesso",
+    "request": 1,
+    "events": [
+      "prazo",
+      "outro",
+      "prazo"
+    ],
+    "dates": [
+      "amanhã",
+      null,
+      "20/06/2026"
+    ],
+    "gold": "AR3",
+    "group": "conflito"
+  },
+  {
+    "id": "M04",
+    "lines": [
+      "O manual foi diagramado em 05/06/2026.",
+      "A cópia precisa ficar pronta até 09/06/2026.",
+      "Peço a cópia da folha de ajuste do berimbau de cena."
+    ],
+    "kind": "cópia",
+    "request": 3,
+    "events": [
+      "outro",
+      "prazo",
+      "outro"
+    ],
+    "dates": [
+      null,
+      "09/06/2026",
+      null
+    ],
+    "gold": "CU2",
+    "group": "vigente"
+  },
+  {
+    "id": "M05",
+    "lines": [
+      "A sopraria solicita acesso ao quadro de fornadas com prazo até ontem.",
+      "A ficha ainda exige o atendimento até hoje.",
+      "Para sanar a divergência, fica valendo somente 18/06/2026."
+    ],
+    "kind": "acesso",
+    "request": 1,
+    "events": [
+      "prazo",
+      "prazo",
+      "correção"
+    ],
+    "dates": [
+      "ontem",
+      "hoje",
+      "18/06/2026"
+    ],
+    "gold": "AN3",
+    "group": "resolvido"
+  },
+  {
+    "id": "M06",
+    "lines": [
+      "Solicito cópia do roteiro de testes dos sinos de palco.",
+      "A caixa que guardava a folha com o prazo chegou vazia.",
+      "O roteiro técnico está com a equipe de som."
+    ],
+    "kind": "cópia",
+    "request": 1,
+    "events": [
+      "outro",
+      "incerto",
+      "outro"
+    ],
+    "dates": [
+      null,
+      null,
+      null
+    ],
+    "gold": "CR2",
+    "group": "lacuna"
+  },
+  {
+    "id": "M07",
+    "lines": [
+      "O prazo que segue em vigor venceu ontem.",
+      "A agenda antiga traz 17/06/2026, data já invalidada.",
+      "A central solicita acesso ao registro de encaixe dos estojos."
+    ],
+    "kind": "acesso",
+    "request": 3,
+    "events": [
+      "prazo",
+      "descartado",
+      "outro"
+    ],
+    "dates": [
+      "ontem",
+      "17/06/2026",
+      null
+    ],
+    "gold": "AU1",
+    "group": "histórico"
+  },
+  {
+    "id": "M08",
+    "lines": [
+      "A planilha indica entrega até ontem.",
+      "Peço cópia do plano de armadilhas ópticas, com limite em 12/06/2026.",
+      "A coordenação revoga os prazos em disputa e confirma 19/06/2026."
+    ],
+    "kind": "cópia",
+    "request": 2,
+    "events": [
+      "prazo",
+      "prazo",
+      "correção"
+    ],
+    "dates": [
+      "ontem",
+      "12/06/2026",
+      "19/06/2026"
+    ],
+    "gold": "CN3",
+    "group": "resolvido"
+  },
+  {
+    "id": "M09",
+    "lines": [
+      "A oficina já recebeu a cópia pedida no chamado anterior.",
+      "O limite é o fim da cura da resina, sem previsão conhecida.",
+      "Agora a oficina solicita acesso ao cadastro de moldes."
+    ],
+    "kind": "acesso",
+    "request": 3,
+    "events": [
+      "outro",
+      "incerto",
+      "outro"
+    ],
+    "dates": [
+      null,
+      null,
+      null
+    ],
+    "gold": "AR2",
+    "group": "ambíguo"
+  },
+  {
+    "id": "M10",
+    "lines": [
+      "A cooperativa pede cópia da relação de matrizes até 15/06/2026.",
+      "A ordem de balcão também exige entrega em 13/06/2026.",
+      "A retificação harmoniza a ordem e estabelece hoje como limite."
+    ],
+    "kind": "cópia",
+    "request": 1,
+    "events": [
+      "prazo",
+      "prazo",
+      "correção"
+    ],
+    "dates": [
+      "15/06/2026",
+      "13/06/2026",
+      "hoje"
+    ],
+    "gold": "CU3",
+    "group": "resolvido"
+  },
+  {
+    "id": "M11",
+    "lines": [
+      "A secretaria classificou este atendimento como rotina.",
+      "Solicito acesso à lista de linguetas do órgão cênico.",
+      "O painel fica na sala de montagem de instrumentos."
+    ],
+    "kind": "acesso",
+    "request": 2,
+    "events": [
+      "rotina",
+      "outro",
+      "outro"
+    ],
+    "dates": [
+      null,
+      null,
+      null
+    ],
+    "gold": "AN1",
+    "group": "rotina"
+  },
+  {
+    "id": "M12",
+    "lines": [
+      "O formulário só autoriza a entrega em 09/06/2026.",
+      "A oficina de máscaras pede uma cópia do mapa de pigmentos.",
+      "A ordem assinada só autoriza a entrega em 10/06/2026."
+    ],
+    "kind": "cópia",
+    "request": 2,
+    "events": [
+      "prazo",
+      "outro",
+      "prazo"
+    ],
+    "dates": [
+      "09/06/2026",
+      null,
+      "10/06/2026"
+    ],
+    "gold": "CR3",
+    "group": "conflito"
+  },
+  {
+    "id": "M13",
+    "lines": [
+      "Peço acesso ao mapa de nichos acústicos até 10/06/2026.",
+      "O plano de montagem está no arquivo de projetos.",
+      "O técnico de ruído validou o desenho das divisórias."
+    ],
+    "kind": "acesso",
+    "request": 1,
+    "events": [
+      "prazo",
+      "outro",
+      "outro"
+    ],
+    "dates": [
+      "10/06/2026",
+      null,
+      null
+    ],
+    "gold": "AU1",
+    "group": "vigente"
+  },
+  {
+    "id": "M14",
+    "lines": [
+      "Quero uma cópia da ficha de limpeza dos foles de ensaio.",
+      "O compromisso de entrega para este pedido é amanhã.",
+      "O acesso da oficina aos foles já está liberado."
+    ],
+    "kind": "cópia",
+    "request": 1,
+    "events": [
+      "outro",
+      "prazo",
+      "outro"
+    ],
+    "dates": [
+      null,
+      "amanhã",
+      null
+    ],
+    "gold": "CN2",
+    "group": "vigente"
+  },
+  {
+    "id": "M15",
+    "lines": [
+      "Peço acesso à tabela de carga da balsa só em 08/06/2026.",
+      "O outro registro da fila só permite liberação em 22/06/2026.",
+      "A equipe mantém os dois registros vigentes."
+    ],
+    "kind": "acesso",
+    "request": 1,
+    "events": [
+      "prazo",
+      "prazo",
+      "outro"
+    ],
+    "dates": [
+      "08/06/2026",
+      "22/06/2026",
+      null
+    ],
+    "gold": "AR2",
+    "group": "conflito"
+  },
+  {
+    "id": "M16",
+    "lines": [
+      "Cabe à oficina disponibilizar o material até hoje.",
+      "A cerâmica pede cópia da folha de testes dos esmaltes.",
+      "A data 24/06/2026 foi sugerida, mas a chefia a recusou."
+    ],
+    "kind": "cópia",
+    "request": 2,
+    "events": [
+      "prazo",
+      "outro",
+      "descartado"
+    ],
+    "dates": [
+      "hoje",
+      null,
+      "24/06/2026"
+    ],
+    "gold": "CU1",
+    "group": "negado"
+  },
+  {
+    "id": "M17",
+    "lines": [
+      "A liberação pedida tem prazo vigente de 16/06/2026.",
+      "O vencimento de ontem era do chamado arquivado.",
+      "Peço acesso ao fichário de vernizes para instrumentos."
+    ],
+    "kind": "acesso",
+    "request": 3,
+    "events": [
+      "prazo",
+      "descartado",
+      "outro"
+    ],
+    "dates": [
+      "16/06/2026",
+      "ontem",
+      null
+    ],
+    "gold": "AN1",
+    "group": "histórico"
+  },
+  {
+    "id": "M18",
+    "lines": [
+      "A entrega depende do pouso do balão, ainda sem previsão.",
+      "A equipe de pista solicita cópia do croqui das amarras.",
+      "Há papel resistente para a impressão do croqui."
+    ],
+    "kind": "cópia",
+    "request": 2,
+    "events": [
+      "incerto",
+      "outro",
+      "outro"
+    ],
+    "dates": [
+      null,
+      null,
+      null
+    ],
+    "gold": "CR1",
+    "group": "ambíguo"
+  },
+  {
+    "id": "M19",
+    "lines": [
+      "A janela de liberação fechava em 27/06/2026.",
+      "O despacho antecipa o vencimento para 10/06/2026.",
+      "A equipe pede acesso ao quadro de contrapesos do cenário."
+    ],
+    "kind": "acesso",
+    "request": 3,
+    "events": [
+      "prazo",
+      "correção",
+      "outro"
+    ],
+    "dates": [
+      "27/06/2026",
+      "10/06/2026",
+      null
+    ],
+    "gold": "AU2",
+    "group": "antecipação"
+  },
+  {
+    "id": "M20",
+    "lines": [
+      "A relojoaria quer uma cópia do gabarito das coroas de ajuste.",
+      "A entrega até ontem constava apenas na ordem anulada.",
+      "A ordem válida pede a entrega até 25/06/2026."
+    ],
+    "kind": "cópia",
+    "request": 1,
+    "events": [
+      "outro",
+      "descartado",
+      "prazo"
+    ],
+    "dates": [
+      null,
+      "ontem",
+      "25/06/2026"
+    ],
+    "gold": "CN3",
+    "group": "histórico"
+  },
+  {
+    "id": "M21",
+    "lines": [
+      "A reabertura veio com o campo de prazo em branco.",
+      "O prazo de amanhã valia apenas antes do encerramento anterior.",
+      "Solicito acesso à caderneta de peças da ponte de ensaio."
+    ],
+    "kind": "acesso",
+    "request": 3,
+    "events": [
+      "incerto",
+      "descartado",
+      "outro"
+    ],
+    "dates": [
+      null,
+      "amanhã",
+      null
+    ],
+    "gold": "AR1",
+    "group": "negado"
+  },
+  {
+    "id": "M22",
+    "lines": [
+      "O carimbo de emissão do protocolo marca 06/06/2026.",
+      "Peço cópia do plano de costura da vela, com entrega até hoje.",
+      "O molde em tecido fica no armário do posto de corte."
+    ],
+    "kind": "cópia",
+    "request": 2,
+    "events": [
+      "outro",
+      "prazo",
+      "outro"
+    ],
+    "dates": [
+      null,
+      "hoje",
+      null
+    ],
+    "gold": "CU2",
+    "group": "vigente"
+  },
+  {
+    "id": "M23",
+    "lines": [
+      "A liberação constava com limite em 10/06/2026.",
+      "Peço acesso à lista de travas. O novo limite substitutivo é amanhã.",
+      "O setor de ferragens guarda a lista."
+    ],
+    "kind": "acesso",
+    "request": 2,
+    "events": [
+      "prazo",
+      "correção",
+      "outro"
+    ],
+    "dates": [
+      "10/06/2026",
+      "amanhã",
+      null
+    ],
+    "gold": "AN2",
+    "group": "prorrogação"
+  },
+  {
+    "id": "M24",
+    "lines": [
+      "O despacho do camarim autoriza entrega apenas em 17/06/2026.",
+      "As duas instruções continuam válidas na fila.",
+      "Peço cópia da marcação do piso, só para entrega em 07/06/2026."
+    ],
+    "kind": "cópia",
+    "request": 3,
+    "events": [
+      "prazo",
+      "outro",
+      "prazo"
+    ],
+    "dates": [
+      "17/06/2026",
+      null,
+      "07/06/2026"
+    ],
+    "gold": "CR3",
+    "group": "conflito"
+  }
+]
