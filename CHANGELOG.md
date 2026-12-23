@@ -1,5 +1,10 @@
 # Alterações · Changelog
 
+## 2.1.0
+
+- [Diagnóstico](diagnostic/REPORT.md) com três famílias, 24 pedidos conhecidos e 12 inéditos. Comparações pareadas de instruções e formatos. A demonstração v2 e as medições anteriores continuam intactas.
+- [Diagnostic](diagnostic/REPORT.md) across three families, 24 familiar requests and 12 new ones. Paired comparisons of instructions and formats. The v2 demo and earlier measurements are unchanged.
+
 ## 2.0.0
 
 [PT](https://mbpaschoal.github.io/ai-reliability-lab/v2/) · [EN](https://mbpaschoal.github.io/ai-reliability-lab/v2/#en)

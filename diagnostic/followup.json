@@ -1,0 +1,26 @@
+{
+  "qwen": {
+    "n": 24,
+    "matched": 24,
+    "strict_valid": 12,
+    "relaxed_valid": 13,
+    "relaxed_joint": 4,
+    "limited": 0
+  },
+  "granite": {
+    "n": 24,
+    "matched": 24,
+    "strict_valid": 0,
+    "relaxed_valid": 0,
+    "relaxed_joint": 0,
+    "limited": 3
+  },
+  "phi": {
+    "n": 24,
+    "matched": 24,
+    "strict_valid": 5,
+    "relaxed_valid": 6,
+    "relaxed_joint": 3,
+    "limited": 0
+  }
+}

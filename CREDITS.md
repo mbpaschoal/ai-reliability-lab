@@ -53,3 +53,11 @@ Consulta em 23/12/2026, somente conceitual. Reviewed on 23 December 2026 for con
 - [NIST/SEMATECH, 7.2.4.1](https://itl.nist.gov/div898/handbook/prc/section2/prc241.htm) · Intervalos de proporções / Proportion intervals.
 - [Tango, 1998, paired proportions](https://www.site.uottawa.ca/~nat/Courses/csi5388/Tango.paired.pdf) · Motivação para diferenças pareadas. O cálculo implementado usa limites binomiais conservadores. Paired differences motivated the comparison. The implementation uses conservative binomial bounds.
 - [UK AI Security Institute, Inspect AI scoring](https://inspect.aisi.org.uk/scorers.html) · [LangSmith, comparison](https://docs.langchain.com/langsmith/compare-experiment-results) · Organização de comparações por caso. No service or library used.
+
+## Diagnóstico de três famílias / Three-family diagnostic
+
+Consulta em 23/12/2026. Os arquivos GGUF Q4_K_M com modelos de conversa embutidos foram usados localmente, sem modificar os pesos ou redistribuir os arquivos. Local use of GGUF Q4_K_M files with embedded chat templates. No weights modified or redistributed. [SHA-256](diagnostic/run.py) · Qwen3.5 4B and llama.cpp as above.
+
+- IBM, [Granite 3.3 2B Instruct](https://huggingface.co/ibm-granite/granite-3.3-2b-instruct) · [IBM GGUF, 7cdf86c](https://huggingface.co/ibm-granite/granite-3.3-2b-instruct-GGUF/tree/7cdf86ccd1f1bb3491c9b7017b033f2e51367397) · [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0).
+- Microsoft, [Phi-4 Mini Instruct](https://huggingface.co/microsoft/Phi-4-mini-instruct) · [Unsloth GGUF, 78eb92a](https://huggingface.co/unsloth/Phi-4-mini-instruct-GGUF/tree/78eb92a46fc37e6b524df991ed9aca9bc6aa7b80) · [MIT](https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/main/LICENSE).
+- Sclar et al., [Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design](https://arxiv.org/abs/2310.11324), 2024. Referência conceitual para variar a forma preservando conteúdo. Conceptual reference for paired formatting changes. No text, data or code reused.

@@ -2,6 +2,8 @@
 
 [Português](README.pt-BR.md) · [Open the lab](https://mbpaschoal.github.io/ai-reliability-lab/v2/#en) · [Four experiments](benchmark/REPORT.md)
 
+[Three-family diagnostic](diagnostic/REPORT.md) · Separate local experiment with Qwen, Granite and Phi. The browser below replays the original Qwen study.
+
 **Your company documented its procedures. How can you tell if AI actually follows them?**
 
 Product and risk teams need to decide whether switching models could let a request with conflicting deadlines bypass mandatory review. Three Qwen3.5 models received the same [Markdown procedure](benchmark/business-rules-v1.md). None met the release criteria. Keep human review in place.

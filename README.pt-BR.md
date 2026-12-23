@@ -2,6 +2,8 @@
 
 [English](README.md) · [Abrir o laboratório](https://mbpaschoal.github.io/ai-reliability-lab/v2/) · [Estudo dos quatro experimentos](benchmark/REPORT.md)
 
+[Diagnóstico com três famílias](diagnostic/REPORT.md) · Experimento local separado com Qwen, Granite e Phi. O navegador abaixo reproduz o estudo original com Qwen.
+
 **Sua empresa documentou os procedimentos. Como saber se a IA realmente os está seguindo?**
 
 Produto e Risco precisam decidir se podem trocar de modelo sem deixar um pedido com prazos conflitantes passar sem revisão. Neste teste, as três variantes do Qwen3.5 receberam o mesmo [procedimento em Markdown](benchmark/business-rules-v1.md). Nenhuma cumpriu os critérios de troca. A recomendação é manter a revisão humana.
