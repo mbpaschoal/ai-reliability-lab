@@ -2,6 +2,8 @@
 
 [English](README.md) · [Abrir o laboratório](https://mbpaschoal.github.io/ai-reliability-lab/v2/) · [Estudo dos quatro experimentos](benchmark/REPORT.md)
 
+[O Python pode decidir?](fact-study/REPORT.md) · Em 24 pedidos fictícios inéditos, o Python acertou todas as decisões com os fatos de referência. Com a extração por IA, o fluxo final reteve todas as urgências nos três modelos.
+
 [Estudo com Hermes](agent-study/REPORT.md) · Como Qwen, Granite e Phi trataram 12 casos inéditos quando o Hermes carregou o procedimento como um conjunto reutilizável de instruções (uma skill), dividiu a tarefa em etapas ou verificou as respostas localmente?
 
 [Diagnóstico com três famílias](diagnostic/REPORT.md) · Estudo anterior de instruções e formatos. A demonstração v2 reproduz o estudo original com Qwen.

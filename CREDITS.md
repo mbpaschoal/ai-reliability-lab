@@ -68,3 +68,13 @@ Consulta em 23/12/2026. Os arquivos GGUF Q4_K_M com modelos de conversa embutido
 - Encode, [HTTPX 0.28.1](https://github.com/encode/httpx/tree/0.28.1) · [BSD-3-Clause](https://github.com/encode/httpx/blob/0.28.1/LICENSE.md). OpenAI, [Python SDK 2.54.0](https://github.com/openai/openai-python/tree/v2.54.0) · [Apache-2.0](https://github.com/openai/openai-python/blob/v2.54.0/LICENSE). Bibliotecas locais sem alterações, transporte em memória. Unmodified local dependencies with in-process transport. No OpenAI service calls.
 - Mesmo motor e arquivos Q4_K_M do diagnóstico de três famílias. Nenhuma biblioteca, dependência transitiva, skill de terceiros, credencial, modelo ou binário incluído. Same runtime and Q4_K_M files as the three-family diagnostic. No libraries, transitive dependencies, third-party skills, credentials, models or binaries bundled.
 - Referências conceituais consultadas em 23/12/2026 / Conceptual references consulted on 23 December 2026. [Hermes profiles](https://hermesagent.com/docs/user-guide/profiles) · [Anthropic, Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents). Separação de estado e verificação independente dos resultados. Separate state and independent outcome checks. No material copied.
+
+## FACT01 · v2.3.0
+
+Mesmas ferramentas, versões e licenças dos estudos locais acima. Os pedidos fictícios, a instrução de extração e as funções deste estudo foram criados para o laboratório com auxílio de IA. Same local tools, versions and licenses as above. The synthetic requests, extraction instructions and functions were created for this lab with AI assistance.
+
+Referências de método, consultadas em 23/12/2026, sem reprodução de conteúdo. Method references consulted on 23 December 2026. No material reproduced.
+
+- NIST, [TAC KBP 2012 Assessment Guidelines v3.1](https://www.nist.gov/tac/2012/KBP/task_guidelines/TAC_KBP_Assessment_Guidelines_V3.1.pdf), pp. 4, 11, 14. Avaliar valor e fonte separadamente / assess values and supporting evidence separately.
+- NIST, [AI RMF Playbook, MEASURE 1.3](https://airc.nist.gov/airmf-resources/playbook/measure/). Revisão independente / independent review.
+- ggml-org, [llama.cpp b12969, GBNF](https://github.com/ggml-org/llama.cpp/blob/b12969/grammars/README.md), MIT. Restrições de saída / output constraints.

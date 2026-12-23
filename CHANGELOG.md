@@ -1,5 +1,10 @@
 # Alterações · Changelog
 
+## 2.3.0
+
+- [Extração com IA e decisão em Python](fact-study/REPORT.md) em 24 novos pedidos fictícios. O Hermes coordenou o teste local. A demonstração v2 permanece igual.
+- [Model extraction and Python decisions](fact-study/REPORT.md) on 24 new synthetic requests. Hermes coordinated the local study. The v2 demo is unchanged.
+
 ## 2.2.0
 
 - [Hermes em ambiente isolado](agent-study/REPORT.md). Quatro fluxos locais com três famílias, 40 pedidos conhecidos e 12 inéditos. Resultados de abstenção, erros e custo de revisão em quantidade de casos. O navegador continua na v2.
