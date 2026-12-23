@@ -1,6 +1,21 @@
 # AI Reliability Lab
 
-[Português](README.pt-BR.md) · [Open the lab](https://mbpaschoal.github.io/ai-reliability-lab/v2/#en) · [Four experiments](benchmark/REPORT.md)
+[Português](README.pt-BR.md) · [Open the lab](https://mbpaschoal.github.io/ai-reliability-lab/v3/#en) · [Four experiments](benchmark/REPORT.md)
+
+**Could switching models hide an overdue request?** Product and risk teams can compare the same queue before and after a change. In v3, the model identifies the request and interprets numbered passages. Python retrieves the original dates and applies the [policy](id-study/business-rules-v1.1.md). Hermes coordinates local calls. An analyst retains the decision.
+
+## Try v3
+
+1. Choose **Compare versions**. Check exact matches, urgent cases and mandatory reviews on 24 fresh synthetic requests. Change the model and inspect a mismatch.
+2. On Home, open **See missed deadline**. In M07, check which deadline still applies. Switch conditions to compare answers with and without IDs.
+3. Choose **Simulate interruption**, resume the batch, check a proposal and edit the financial assumptions. As approver, record a verdict and export the summary. Expansion is blocked.
+
+[Comparison and limits](id-study/REPORT.md) · [Method, text alternative and setup](id-study/METHOD.md) · [Case results](id-study/results.json) · [Silent v3 walkthrough in Portuguese](media/v3/demo.webm)
+
+![Comparing models in v3](media/v3/home-en.png)
+![Checking the original passages for a request](media/v3/review-en.png)
+
+## Preserved studies
 
 [Does the model copy dates from examples?](source-study/REPORT.md) · Replacing the example date with DD/MM/AAAA stopped all three models from repeating it on 24 new synthetic requests. Requiring four verbatim quotes per request withheld every decision.
 
@@ -14,7 +29,7 @@
 
 Product and risk teams need to decide whether switching models could let a request with conflicting deadlines bypass mandatory review. Three Qwen3.5 models received the same [Markdown procedure](benchmark/business-rules-v1.md). None met the release criteria. Keep human review in place.
 
-## Try the decision
+## [Replay the original v2](https://mbpaschoal.github.io/ai-reliability-lab/v2/#en)
 
 1. Choose **Compare models**. Check the request type, priority and supporting line.
 2. In **Policy update**, inspect H01. Tomorrow now counts as urgent. The 4B model answered “urgent” both before and after the change. Getting the new answer right does not show that the model adapted.
@@ -25,7 +40,7 @@ Product and risk teams need to decide whether switching models could let a reque
 
 [Silent walkthrough in Portuguese](media/v2/demo.webm) · [Text alternative and architecture](METHOD.md)
 
-## What we measured
+## What we measured in v2
 
 The lab ran 558 local calls across 31 fictional requests using three seeds. The first pass over 24 held-out requests measures quality. The other passes measure consistency. A full match requires all three fields. Catching urgent requests cannot offset missing mandatory reviews.
 

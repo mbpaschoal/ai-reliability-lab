@@ -87,3 +87,15 @@ Referências de método consultadas em 23/12/2026, sem reprodução. Method refe
 
 - NIST/SEMATECH, e-Handbook of Statistical Methods, [§5.3.3.3](https://www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm), [§5.5.9.4](https://itl.nist.gov/div898/handbook/pri/section5/pri594.htm). Desenho fatorial e interação / factorial design and interaction.
 - Gao et al., [Enabling Large Language Models to Generate Text with Citations](https://aclanthology.org/2023.emnlp-main.398/), EMNLP 2023, §3.3. Separar presença da citação e suporte ao fato / distinguish quote presence from factual support.
+
+## ID01 · v3.0.0
+
+Maria Beatriz Paschoal propôs o estudo e aprovou a nova arquitetura. Codex implementou a comparação e a interface. O projeto reutiliza a marca, o simulador econômico e o adaptador de seus estudos anteriores. Mesmas versões e licenças de ferramentas e pesos locais de FACT02. Nenhuma biblioteca, modelo ou dependência transitiva distribuída na nova rota. Os dados, as capturas e o vídeo da v3 foram produzidos para este estudo sintético.
+
+Maria Beatriz Paschoal proposed the study and approved the architecture. Codex implemented the comparison and interface. This release reuses the project’s own mark, economic simulator and adapter. Same local tools, weights and licenses as FACT02. The new route bundles no libraries, weights or transitive dependencies. The synthetic data, screenshots and video were created for this study.
+
+Referências conceituais consultadas em 23/12/2026, sem importar texto, ativos, código ou dados. Conceptual references consulted on 23 December 2026. No text, assets, code or data imported.
+
+- DeYoung et al., [ERASER, ACL 2020 §4](https://aclanthology.org/2020.acl-main.408/). Avaliar evidência e resposta separadamente / score evidence and answers separately.
+- Google, [LangExtract](https://github.com/google/langextract), conceito de posição no original / source offsets, concept only. OASIS, [Akoma Ntoso 1.0, 2018](https://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part1-vocabulary/akn-core-v1.0-os-part1-vocabulary.html), distinção entre evento e vigência / events and validity.
+- W3C, [WCAG 2.2](https://www.w3.org/TR/WCAG22/) e [Table Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/table/). Teclado, foco, refluxo e tabela / keyboard, focus, reflow and tables.

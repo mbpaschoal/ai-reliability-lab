@@ -1,6 +1,21 @@
 # AI Reliability Lab
 
-[English](README.md) · [Abrir o laboratório](https://mbpaschoal.github.io/ai-reliability-lab/v2/) · [Estudo dos quatro experimentos](benchmark/REPORT.md)
+[English](README.md) · [Abrir o laboratório](https://mbpaschoal.github.io/ai-reliability-lab/v3/) · [Estudo dos quatro experimentos](benchmark/REPORT.md)
+
+**Uma troca de modelo pode esconder um prazo vencido?** Produto e Risco podem comparar a mesma fila antes e depois da mudança. Na v3, a IA identifica o pedido e interpreta trechos numerados. O Python recupera as datas originais e aplica a [política](id-study/business-rules-v1.1.md). O Hermes coordena as chamadas locais. A decisão continua com o analista.
+
+## Experimente a v3
+
+1. Selecione **Comparar versões**. Confira o total de acertos, as urgências e as revisões obrigatórias em 24 pedidos fictícios inéditos. Mude de modelo e examine uma divergência.
+2. No Início, abra **Ver prazo perdido**. Em M07, confira qual prazo ainda vale. Alterne a condição para comparar a resposta com e sem IDs.
+3. Em **Simular interrupção**, retome o lote, confira uma proposta e altere as premissas econômicas. Como aprovador, registre um parecer e exporte o resumo. Os controles impedem expansão.
+
+[Comparação e limites](id-study/REPORT.md) · [Método, alternativa textual e execução](id-study/METHOD.md) · [Resultados por caso](id-study/results.json) · [Vídeo silencioso da v3](media/v3/demo.webm)
+
+![Comparação de modelos na versão 3](media/v3/home.png)
+![Conferência dos trechos de um pedido](media/v3/review.png)
+
+## Estudos preservados
 
 [A IA copia datas dos exemplos?](source-study/REPORT.md) · Trocar a data do exemplo por DD/MM/AAAA eliminou a repetição dessa data nos três modelos em 24 novos pedidos fictícios. Exigir quatro citações literais por pedido reteve todas as decisões.
 
@@ -14,7 +29,7 @@
 
 Produto e Risco precisam decidir se podem trocar de modelo sem deixar um pedido com prazos conflitantes passar sem revisão. Neste teste, as três variantes do Qwen3.5 receberam o mesmo [procedimento em Markdown](benchmark/business-rules-v1.md). Nenhuma cumpriu os critérios de troca. A recomendação é manter a revisão humana.
 
-## Experimente
+## [Reproduzir a v2 original](https://mbpaschoal.github.io/ai-reliability-lab/v2/)
 
 1. Escolha **Comparar modelos**. Confira o tipo, a prioridade e a linha que sustenta a resposta.
 2. Em **Mudança de política**, examine H01. Amanhã passou a ser urgente. O 4B respondeu “urgente” antes e depois. O acerto na nova versão, sozinho, não prova que o modelo acompanhou a mudança.
@@ -25,7 +40,7 @@ Produto e Risco precisam decidir se podem trocar de modelo sem deixar um pedido 
 
 [Vídeo silencioso](media/v2/demo.webm) · [Alternativa textual e arquitetura](METHOD.md)
 
-## O que foi medido
+## O que foi medido na v2
 
 O laboratório executou 558 chamadas locais em 31 pedidos fictícios com três sementes. A primeira passagem em 24 pedidos reservados mede qualidade. As demais medem estabilidade. Um acerto completo exige os três campos corretos. Acertar a urgência não compensa ignorar uma revisão obrigatória.
 

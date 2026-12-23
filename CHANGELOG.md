@@ -1,5 +1,10 @@
 # Alterações · Changelog
 
+## 3.0.0
+
+- [Demonstração PT/EN](https://mbpaschoal.github.io/ai-reliability-lab/v3/) com os estudos históricos, inspeção do original, fila e decisão simuladas. [Teste por IDs](id-study/REPORT.md) em 24 casos novos e 24 conhecidos, separados. Automação bloqueada. A versão 2 permanece disponível.
+- [Bilingual demo](https://mbpaschoal.github.io/ai-reliability-lab/v3/#en) with historical studies, original text inspection, simulated queue and human verdict. [ID study](id-study/REPORT.md) with 24 new and 24 known cases reported separately. Automation blocked. Version 2 remains available.
+
 ## 2.4.0
 
 - [Datas e fontes](source-study/REPORT.md). Duas mudanças testadas separadamente e em conjunto. Revisão humana mantida.
