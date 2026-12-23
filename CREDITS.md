@@ -31,3 +31,25 @@ Estudo conceitual em 23/12/2026, sem reprodução. Conceptual references only, r
 - [Inspect AI, UK AI Security Institute, scorers, main](https://github.com/UKGovernmentBEIS/inspect_ai/blob/main/docs/scorers.qmd) · [MIT](https://github.com/UKGovernmentBEIS/inspect_ai/blob/main/LICENSE) · Distinguir pontuação e decisão. Separate scoring from approval.
 - [GOV.UK Service Manual, usability testing](https://www.gov.uk/service-manual/user-research/using-moderated-usability-testing) · Tarefa sem pistas em revisão por agentes. Unprompted task selection in an agent review.
 - [NIST AI 600-1, appendix A.2, 2024](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf) · Contexto e limites da avaliação. Evaluation context and limitations.
+
+## v2.0.0 · Avaliação de políticas / Policy evaluation
+
+Beatriz Paschoal propôs a hipótese e aprovou o escopo. Codex produziu o código, os procedimentos fictícios, os testes, a análise e a mídia da v2. Um agente de QA independente criou o gabarito. Outro agente o conferiu. O desenho Onda de Beatriz e os controles de simulação da v1.1 foram reutilizados no projeto, com nova apresentação e lógica de revisão.
+
+Beatriz Paschoal proposed the hypothesis and approved the scope. Codex produced the code, fictional procedures, tests, analysis and v2 media. A separate QA agent created the answer key and another agent checked it. The portfolio’s Onda identity and v1.1 simulation controls were reused with a new presentation and review logic.
+
+### Inferência local / Local inference
+
+- [llama.cpp b12969, ggml authors](https://github.com/ggml-org/llama.cpp/releases/tag/b12969) · [MIT, commit 74e7f4465](https://github.com/ggml-org/llama.cpp/blob/74e7f4465/LICENSE). Executável macOS arm64 sem alterações. Unmodified macOS arm64 executable.
+- Qwen Team, Qwen3.5 · [2B](https://huggingface.co/Qwen/Qwen3.5-2B) · [4B](https://huggingface.co/Qwen/Qwen3.5-4B) · [9B](https://huggingface.co/Qwen/Qwen3.5-9B). [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0).
+- Unsloth, Qwen3.5 GGUF Q4_K_M · [2B](https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/tree/f6d5376be1edb4d416d56da11e5397a961aca8ae) · [4B](https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/tree/e87f176479d0855a907a41277aca2f8ee7a09523) · [9B](https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/tree/3885219b6810b007914f3a7950a8d1b469d598a5). Apache-2.0. Arquivos usados com os hashes publicados na origem. Inference used files matching the published SHA-256 values in the [protocol](benchmark/protocol.json).
+
+O repositório distribui resultados de casos sintéticos. Não incorpora o motor, seus componentes, pesos, bibliotecas ou respostas livres. This repository shares synthetic evaluation results. No engine, components, weights, packages or free-form completions are bundled.
+
+### Referências de método / Method references
+
+Consulta em 23/12/2026, somente conceitual. Reviewed on 23 December 2026 for concepts only.
+
+- [NIST/SEMATECH, 7.2.4.1](https://itl.nist.gov/div898/handbook/prc/section2/prc241.htm) · Intervalos de proporções / Proportion intervals.
+- [Tango, 1998, paired proportions](https://www.site.uottawa.ca/~nat/Courses/csi5388/Tango.paired.pdf) · Motivação para diferenças pareadas. O cálculo implementado usa limites binomiais conservadores. Paired differences motivated the comparison. The implementation uses conservative binomial bounds.
+- [UK AI Security Institute, Inspect AI scoring](https://inspect.aisi.org.uk/scorers.html) · [LangSmith, comparison](https://docs.langchain.com/langsmith/compare-experiment-results) · Organização de comparações por caso. No service or library used.

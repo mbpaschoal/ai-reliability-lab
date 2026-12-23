@@ -1,5 +1,12 @@
 # Alterações · Changelog
 
+## 2.0.0
+
+[PT](https://mbpaschoal.github.io/ai-reliability-lab/v2/) · [EN](https://mbpaschoal.github.io/ai-reliability-lab/v2/#en)
+
+- Quatro experimentos locais com três Qwen3.5, duas políticas e referência independente. A nova rota reproduz medições e simula a decisão. As rotas anteriores continuam disponíveis.
+- Four local experiments with three Qwen3.5 models, two policies and an independent key. The new route replays measurements and simulates approval. Earlier routes remain available.
+
 ## 1.1.0
 
 [PT](https://mbpaschoal.github.io/ai-reliability-lab/v1.1/) · [EN](https://mbpaschoal.github.io/ai-reliability-lab/v1.1/#en)

@@ -1,40 +1,45 @@
 # AI Reliability Lab
 
-[English](README.md) · [Abrir a demonstração](https://mbpaschoal.github.io/ai-reliability-lab/v1.1/)
-[Demonstração anterior · v1.0](https://mbpaschoal.github.io/ai-reliability-lab/v1/)
+[English](README.md) · [Abrir o laboratório](https://mbpaschoal.github.io/ai-reliability-lab/v2/) · [Estudo dos quatro experimentos](benchmark/REPORT.md)
 
-**Vale trocar de versão?** Equipes de produto e risco comparam regras de extração antes de implantá-las. Se uma atualização deixar o pedido T07 na fila de rotina, a equipe pode perder o prazo das 17h.
+**Sua empresa documentou os procedimentos. Como saber se a IA realmente os está seguindo?**
 
-## Experimente a decisão
+Produto e Risco precisam decidir se podem trocar de modelo sem deixar um pedido com prazos conflitantes passar sem revisão. Neste teste, as três variantes do Qwen3.5 receberam o mesmo [procedimento em Markdown](benchmark/business-rules-v1.md). Nenhuma cumpriu os critérios de troca. A recomendação é manter a revisão humana.
 
-Escolha **Comparar versões** e confira o prazo de T07 nos dez pedidos fictícios. Para ensaiar uma falha, volte ao Início e escolha **Testar retomada**. Retome o lote, marque T07 como urgente e assuma o papel de aprovador. Devolva B para correção e exporte o resumo JSON. Reinicie para comparar C.
+## Experimente
 
-A amostra reservada contém dois pedidos urgentes. A classificou 8/10 corretamente e detectou 2/2 urgências. B classificou 9/10 e detectou 1/2. B não sinalizou a urgência de T07 e ficou bloqueada. C classificou 10/10 nesta amostra. Os resultados descrevem regras determinísticas sobre textos sintéticos. Os custos da demonstração são hipóteses.
+1. Escolha **Comparar modelos**. Confira o tipo, a prioridade e a linha que sustenta a resposta.
+2. Em **Mudança de política**, examine H01. Amanhã passou a ser urgente. O 4B respondeu “urgente” antes e depois. O acerto na nova versão, sozinho, não prova que o modelo acompanhou a mudança.
+3. Volte ao Início e escolha **Testar retomada**. Retome a fila, corrija uma divergência e altere o volume. Como aprovador, decida se mantém a revisão humana e exporte o resumo. Reinicie para limpar a sessão.
 
-![Início Onda](media/v1.1/home.png)
-![Conferência da fonte](media/v1.1/review.png)
+![Início da avaliação de políticas](media/v2/home.png)
+![Comparação e revisão da fonte](media/v2/review.png)
 
-[Vídeo silencioso em português](media/v1.1/demo.webm) · [Percurso textual e métodos](METHOD.md)
+[Vídeo silencioso](media/v2/demo.webm) · [Alternativa textual e arquitetura](METHOD.md)
 
-## Executar localmente
+## O que foi medido
 
-Use Python 3.11 ou superior em um ambiente virtual. A área de trabalho local usa Streamlit.
+O laboratório executou 558 chamadas locais em 31 pedidos fictícios com três sementes. A primeira passagem em 24 pedidos reservados mede qualidade. As demais medem estabilidade. Um acerto completo exige os três campos corretos. Acertar a urgência não compensa ignorar uma revisão obrigatória.
+
+| Qwen3.5 · procedimento v1 | Acertos completos | Urgências detectadas | Revisões obrigatórias detectadas |
+|---|---:|---:|---:|
+| 2B | 0/24 | 6/6 | 0/6 |
+| 4B | 4/24 | 6/6 | 1/6 |
+| 9B | 7/24 | 6/6 | 0/6 |
+
+As entradas foram idênticas entre modelos. A equivalência ficou inconclusiva na margem de ±5 pontos percentuais. A amostra intencional, as respostas de três caracteres e a única família de modelos limitam a conclusão. Não houve teste com outros fornecedores ou documentos reais.
+
+## Reproduza sem chamar um modelo
+
+A página usa medições gravadas. Ela simula a fila, os papéis e as premissas econômicas. As entradas ficam na aba e a exportação é local. O GitHub Pages pode registrar o IP da visita. O controle de acerto total usa o gabarito e serve apenas para testar a aprovação.
+
+Com Python 3.9 ou superior, execute os testes da pontuação e da exportação. A [reprodução da inferência](benchmark/REPORT.md) exige instalação local separada. A execução de referência não teve cobrança de API. Energia e equipamento não foram precificados.
 
 ```sh
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m streamlit run app.py
+cd benchmark
+python3 -B -m unittest test_score test_publish
 ```
 
-A avaliação determinística e o piloto usam apenas a biblioteca padrão do Python. A suíte completa requer Streamlit. Execute os testes em outro terminal com o mesmo ambiente ativo.
+[Plano congelado](benchmark/PLAN.md) · [Resultados](benchmark/results.json) · [Créditos e licenças](CREDITS.md) · [Alterações](CHANGELOG.md)
 
-```sh
-python -B -m unittest discover -p 'test_*.py'
-python -B evaluate.py
-python -B pilot.py --repeats 20
-```
-
-[Método, arquitetura e limites](METHOD.md) · [Créditos e licenças](CREDITS.md) · [Alterações](CHANGELOG.md)
-
-Após carregar os arquivos, a demonstração executa no navegador. Os casos são fictícios e os papéis são simulados. Não há modelo, autenticação ou implantação real conectados. O GitHub Pages recebe as solicitações normais do site. A demonstração não envia suas entradas a um servidor.
+As [versões 1.1](https://mbpaschoal.github.io/ai-reliability-lab/v1.1/) e [1.0](https://mbpaschoal.github.io/ai-reliability-lab/v1/) comparam regras determinísticas. O [Streamlit local da v1](https://github.com/mbpaschoal/ai-reliability-lab/blob/v1.1.0/README.pt-BR.md) continua disponível. Beatriz Paschoal definiu a hipótese. Codex implementou e executou o ensaio com revisão independente por agentes.

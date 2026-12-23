@@ -1,40 +1,45 @@
 # AI Reliability Lab
 
-[Português](README.pt-BR.md) · [Open the browser demo](https://mbpaschoal.github.io/ai-reliability-lab/v1.1/#en)
-[Previous demo · v1.0](https://mbpaschoal.github.io/ai-reliability-lab/v1/#en)
+[Português](README.pt-BR.md) · [Open the lab](https://mbpaschoal.github.io/ai-reliability-lab/v2/#en) · [Four experiments](benchmark/REPORT.md)
 
-**Should you switch versions?** Product and risk teams compare extraction rules before deployment. If an update sends request T07 to the routine queue, the team could miss the 5 p.m. deadline.
+**Your company documented its procedures. How can you tell if AI actually follows them?**
+
+Product and risk teams need to decide whether switching models could let a request with conflicting deadlines bypass mandatory review. Three Qwen3.5 models received the same [Markdown procedure](benchmark/business-rules-v1.md). None met the release criteria. Keep human review in place.
 
 ## Try the decision
 
-Choose **Compare versions** and check T07’s deadline in the batch of ten fictional requests. To simulate an outage, go back to Home and select **Test recovery**. Resume the batch, flag T07 as urgent and switch to the approver role. Return B for revision and export the JSON summary. Reset to compare C.
+1. Choose **Compare models**. Check the request type, priority and supporting line.
+2. In **Policy update**, inspect H01. Tomorrow now counts as urgent. The 4B model answered “urgent” both before and after the change. Getting the new answer right does not show that the model adapted.
+3. Return to Home and choose **Test recovery**. Resume the queue, correct a discrepancy and change the volume. Switch to approver, decide whether to keep human review and export the summary. Reset to clear the session.
 
-The held-out sample contains two urgent requests. A classified 8/10 correctly and detected 2/2 urgent requests. B classified 9/10 correctly and detected 1/2. B failed to flag T07 as urgent, blocking the release. C classified 10/10 in this sample. These results describe deterministic rules on synthetic text. Costs in the demo are assumptions.
+![Policy comparison home screen in Portuguese](media/v2/home.png)
+![Reviewing the evidence in Portuguese](media/v2/review.png)
 
-![Onda home screen](media/v1.1/home.png)
-![Source review](media/v1.1/review.png)
+[Silent walkthrough in Portuguese](media/v2/demo.webm) · [Text alternative and architecture](METHOD.md)
 
-[Silent walkthrough in Portuguese](media/v1.1/demo.webm) · [Text walkthrough and methods](METHOD.md)
+## What we measured
 
-## Run locally
+The lab ran 558 local calls across 31 fictional requests using three seeds. The first pass over 24 held-out requests measures quality. The other passes measure consistency. A full match requires all three fields. Catching urgent requests cannot offset missing mandatory reviews.
 
-Use Python 3.11 or newer in a virtual environment. Streamlit is needed for the local workspace.
+| Qwen3.5 · policy v1 | Full matches | Urgent requests caught | Mandatory reviews caught |
+|---|---:|---:|---:|
+| 2B | 0/24 | 6/6 | 0/6 |
+| 4B | 4/24 | 6/6 | 1/6 |
+| 9B | 7/24 | 6/6 | 0/6 |
+
+All models received identical inputs. Equivalence remains inconclusive at a ±5 percentage point margin. The deliberately selected cases, three-character outputs and single model family limit interpretation. No other suppliers or real documents were tested.
+
+## Reproduce checks without running a model
+
+The site replays recorded measurements and simulates a queue, roles and financial assumptions. Inputs stay in the tab and exports are local. GitHub Pages may log your IP. The perfect control uses the answer key solely to exercise approval.
+
+Run the scoring and export tests with Python 3.9 or later. [Reproducing inference](benchmark/REPORT.md) requires a separate local setup. The reference run incurred no API charge. Electricity and hardware were not priced.
 
 ```sh
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m streamlit run app.py
+cd benchmark
+python3 -B -m unittest test_score test_publish
 ```
 
-For the deterministic evaluation and pilot, only the Python standard library is needed. The full test suite requires Streamlit. Run the tests in another terminal with the same environment activated.
+[Frozen plan](benchmark/PLAN.md) · [Results](benchmark/results.json) · [Credits and licences](CREDITS.md) · [Changelog](CHANGELOG.md)
 
-```sh
-python -B -m unittest discover -p 'test_*.py'
-python -B evaluate.py
-python -B pilot.py --repeats 20
-```
-
-[Method, architecture and limits](METHOD.md) · [Credits and licenses](CREDITS.md) · [Changes](CHANGELOG.md)
-
-The browser demo runs locally in your browser after loading its assets. It uses packaged fictional cases and simulated roles. No model, authentication or real deployment is connected. GitHub Pages receives ordinary site requests. The demo does not send your inputs to a server.
+Earlier versions [1.1](https://mbpaschoal.github.io/ai-reliability-lab/v1.1/#en) and [1.0](https://mbpaschoal.github.io/ai-reliability-lab/v1/#en) compare deterministic rules. The [v1 Streamlit workspace](https://github.com/mbpaschoal/ai-reliability-lab/blob/v1.1.0/README.md) remains available. Beatriz Paschoal proposed the hypothesis. Codex implemented and ran the experiments with separate agent reviews.

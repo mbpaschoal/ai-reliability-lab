@@ -1,3 +1,23 @@
+# v2 · Procedimentos e modelos / Procedures and models
+
+[Experimentos e limitações · Experiments and limitations](benchmark/REPORT.md) · [PT](https://mbpaschoal.github.io/ai-reliability-lab/v2/) · [EN](https://mbpaschoal.github.io/ai-reliability-lab/v2/#en)
+
+## Arquitetura e percurso do vídeo
+
+O executor Python envia tokens a um processo local isolado por modelo. O pontuador confronta as respostas com o gabarito. A exportação verifica a cobertura e gera o conjunto estático para o navegador. A interface recalcula contagens e cenários, sem executar os modelos. As decisões ficam na aba. Se os IDs ou a política divergirem, suspenda a troca e encaminhe à revisão humana. A pessoa responsável deve autorizar qualquer mudança.
+
+O vídeo mostra o Início, a pausa após 12 pedidos, a retomada e o reenvio dos 24 IDs. Na fila, a pessoa confere o trecho e aplica o gabarito sem alterar a pontuação. Muda o volume para 600 pedidos por mês e assume a aprovação. A expansão continua bloqueada. Ela mantém a revisão humana, exporta o JSON e reinicia.
+
+## Architecture and video transcript
+
+The Python runner passes tokens to one isolated local process per model. The scorer compares responses with an independent key. The exporter checks coverage and creates a static browser dataset. The interface recalculates counts and scenarios without running models. Decisions stay in the tab. If IDs or the policy do not match, suspend the switch and return to human review. A person must authorise any change.
+
+The video shows Home, a pause after 12 requests, recovery and resubmission of 24 IDs. The reviewer checks the passage and applies the reference without changing the score. Monthly volume changes to 600. The approver sees that expansion remains blocked, keeps human review, exports JSON and resets.
+
+---
+
+## Histórico v1 · Previous v1 study
+
 # Método e arquitetura · Method and architecture
 
 [Português](#português) · [English](#english) · [Demo](https://mbpaschoal.github.io/ai-reliability-lab/v1.1/) · [Credits](CREDITS.md)
