@@ -4,6 +4,8 @@
 
 ## Português
 
+Comparamos 24 pedidos já conhecidos (H) e 12 inéditos (J) em conjuntos separados.
+
 **Manter a revisão humana.** O mesmo procedimento produziu erros diferentes em cada modelo. A forma de responder mudou quais pedidos receberam a classificação correta. Retirar apenas os marcadores de título do Markdown não trouxe ganho consistente. Nenhuma das configurações testadas passou pelos critérios de liberação.
 
 - **O que derrubou a nota?** Um acerto completo exige tipo, prioridade e linha de evidência corretos ao mesmo tempo. Nos 12 pedidos inéditos, o Granite acertou o tipo e a prioridade juntos em 7. Só 2 também citavam a linha correta. Em J11 há dois prazos incompatíveis. A regra exige revisão e a segunda linha do conflito. O Granite pediu revisão, mas citou a primeira linha. O Qwen classificou como urgente. O Phi pediu revisão, mas errou o tipo e a linha.
@@ -16,10 +18,12 @@
 
 ## English
 
+We tested 24 familiar requests (H) and 12 fresh ones (J) separately.
+
 **Keep human review.** The same procedure led to different errors across models. Changing the response format changed which requests were handled correctly. Removing Markdown heading markers produced no consistent gain. No tested configuration met the release criteria.
 
 - **Scoring.** A full match requires the correct type, priority and evidence line together. Granite got type and priority right on 7 of 12 fresh requests. Only 2 also cited the right line. In J11 two deadlines conflict. The rule requires review and the second conflicting line. Granite requested review but cited the first line. Qwen flagged urgency. Phi requested review but missed both type and line.
-- **Policy.** Going from generic instructions to the full procedure moved fresh matches from 1 to 5 for Qwen, 2 to 2 for Granite and 1 to 3 for Phi. Removing heading markers alone changed 5, 2 and 3 to 4, 2 and 3. Models received text. File extensions were never a treatment.
+- **Policy.** Going from generic instructions to the full procedure moved fresh matches from 1 to 5 for Qwen, 2 to 2 for Granite and 1 to 3 for Phi. Removing heading markers alone changed 5, 2 and 3 to 4, 2 and 3. Models received text. We did not compare file extensions.
 - **Format.** Spacing out the codes gave Qwen six gains and one loss on H and two gains without a full-match loss on J. Mandatory review recall on J still fell from 1/3 to 0/3. The illustrative 90% interval for the change in joint accuracy on J spans −24.4 to +48.4 percentage points. Granite scored 0/12 with 12/12 stable triples. Phi fell from 3 to 2. Each tokenizer encoded all six isolated letter pairs as single tokens, so AU2 can bundle type and priority. This does not establish which tokens were sampled or what caused each error.
 - **Unconstrained generation.** With the same words requested and no grammar, 12, 24 and 19 outputs respectively violated the contract on H. The [follow-up](followup.json) reproduced 72/72 output hashes. Allowing capitalization, whitespace and a trailing period recovered one full match for Qwen, none for Granite and one for Phi. Three Granite outputs reached the generation limit on this pass. Invalid text could still contain a correct decision in a different format.
 - **Policy change.** The updated policy made tomorrow urgent. With compact codes, no model correctly switched from normal to urgent on the six changed H cases or the three changed J cases on the first seed. An existing urgent answer can become correct without a behavioral change. With words, Phi made one correct transition on H and Granite one on J.

@@ -2,7 +2,7 @@
 
 [Português](README.pt-BR.md) · [Open the lab](https://mbpaschoal.github.io/ai-reliability-lab/v2/#en) · [Four experiments](benchmark/REPORT.md)
 
-[Three-family diagnostic](diagnostic/REPORT.md) · Separate local experiment with Qwen, Granite and Phi. The browser below replays the original Qwen study.
+[Three-family diagnostic](diagnostic/REPORT.md) · Separate local experiment with Qwen, Granite and Phi. The v2 demo replays the original Qwen study.
 
 **Your company documented its procedures. How can you tell if AI actually follows them?**
 
@@ -29,7 +29,7 @@ The lab ran 558 local calls across 31 fictional requests using three seeds. The 
 | 4B | 4/24 | 6/6 | 1/6 |
 | 9B | 7/24 | 6/6 | 0/6 |
 
-All models received identical inputs. Equivalence remains inconclusive at a ±5 percentage point margin. The deliberately selected cases, three-character outputs and single model family limit interpretation. No other suppliers or real documents were tested.
+All models received identical inputs. Equivalence remains inconclusive at a ±5 percentage point margin. The deliberately selected cases, three-character outputs and single model family limit interpretation. The v2 demo covers only Qwen and fictional requests.
 
 ## Reproduce checks without running a model
 
