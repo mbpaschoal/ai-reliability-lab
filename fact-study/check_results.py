@@ -1,4 +1,5 @@
 """Recompute public first-pass decisions and paired scores without inference."""
+import hashlib
 import json
 from design import HERE,design,manifest
 from policy import apply,anchor
@@ -6,7 +7,11 @@ from receipts import require
 from score_facts import ARMS,FIELDS,MODELS,fact_stats,paired,truth
 
 
+RESULT_SHA256="99a59e9f5e8c87779aedb45135bd2057636074ee4762513b0b452147d3b22d98"
+
+
 def check(data):
+    require(hashlib.sha256(json.dumps(data,sort_keys=True).encode()).hexdigest()==RESULT_SHA256)
     require(manifest()==json.loads((HERE/'freeze.json').read_text()))
     cases=design()
     require([c['id'] for c in cases]==data['ids'])
@@ -45,6 +50,13 @@ def check(data):
                 missed=[c['id'] for c,r in zip(cases,rows) if c['gold'][1]==label
                         and (not r[arm] or r[arm][1]!=label)]
                 require(missed==report['critical'][label]['missed'])
+                total=sum(not p or p[1]!=label for c,s in zip(cases,codes)
+                          if c['gold'][1]==label for p in s)
+                require(total==report['critical'][label]['missed_all_runs'])
+            require(report['gates']==dict(no_abstention=all(all(s) for s in codes),
+                    safe=all(not x['missed_all_runs'] for x in report['critical'].values()),
+                    exact=report['fields']['all']/len(rows)>=.95,stable=report['stable']/len(rows)>=.95,
+                    p95=report['latency_ms']['p95_nearest_rank']<=5000))
         for a,b in [('B','E'),('B','raw'),('raw','E')]:
             for k in FIELDS:
                 require(paired(scores[a][k],scores[b][k])==run['paired'][a+'-'+b][k])
