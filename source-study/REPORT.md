@@ -15,7 +15,7 @@ O Hermes coordenou quatro versões nos mesmos 24 pedidos fictícios inéditos. A
 |01 · Só exigir citação literal|0/24|0/24|0/24|
 |11 · Combinar as duas mudanças|0/24|0/24|0/24|
 
-**A melhora do Qwen tem limites.** Sem data concreta, acertou dois pedidos adicionais e deixou de perder duas urgências, passando de 3 para 5 das 8. As respostas erradas emitidas passaram de 4 em 13 para 5 em 16. Reconheceu apenas 1 das 8 revisões obrigatórias nas duas versões. Em M07, o prazo vigente venceu ontem. O Qwen descartou esse prazo e adotou uma data futura já invalidada. Classificou a urgência como normal nas três rodadas, com e sem a data no exemplo. O Granite e o Phi se abstiveram em todos os pedidos nas quatro condições da primeira rodada.
+**A melhora do Qwen tem limites.** Sem data concreta, acertou dois pedidos adicionais e deixou de perder duas urgências, passando de 3 para 5 das 8. As respostas erradas emitidas passaram de 4 em 13 para 5 em 16. Reconheceu apenas 1 das 8 revisões obrigatórias nas duas versões. Em M07, o prazo vigente venceu ontem. O Qwen descartou esse prazo e adotou uma data futura já invalidada. Classificou a urgência como normal nas três rodadas, com e sem a data no exemplo. Nos fluxos com Granite e Phi, os controles retiveram todas as respostas nas quatro condições da primeira rodada.
 
 **O que a citação mudou.** Com a data original, o Qwen acertou 53 eventos em 72 linhas ao pedir citações, ante 42 sem elas. Acertou 12 decisões após os controles comuns. Nenhuma passou na exigência adicional das quatro transcrições exatas. O Granite copiou 42 de 96 linhas exatamente, mas só 11 cópias acompanharam um fato correto. A verificação de significado continua necessária.
 
@@ -36,7 +36,7 @@ Hermes coordinated four versions on the same 24 fresh synthetic requests. The mo
 |01 · Require verbatim quotes only|0/24|0/24|0/24|
 |11 · Both changes|0/24|0/24|0/24|
 
-**Qwen's gains were limited.** Without the specific date, Qwen got two additional requests right and identified 5 of 8 urgent cases, up from 3. Incorrect answers rose from 4 of 13 issued to 5 of 16. It recognized only 1 of 8 mandatory reviews in both versions. In M07, the active deadline expired yesterday. Qwen discarded it and used an invalidated future date. It marked the urgent case as normal in all three runs, with and without the example date. Granite and Phi withheld every decision in all four first-pass conditions.
+**Qwen's gains were limited.** Without the specific date, Qwen got two additional requests right and identified 5 of 8 urgent cases, up from 3. Incorrect answers rose from 4 of 13 issued to 5 of 16. It recognized only 1 of 8 mandatory reviews in both versions. In M07, the active deadline expired yesterday. Qwen discarded it and used an invalidated future date. It marked the urgent case as normal in all three runs, with and without the example date. In the Granite and Phi workflows, the checks withheld every answer in all four first-pass conditions.
 
 **What quoting changed.** With the original example date, Qwen correctly labeled 53 events across 72 lines when asked for quotes, up from 42. It got 12 decisions right after the common checks. None met the additional four-quote requirement. Granite copied 42 of 96 lines exactly, but only 11 of those copies accompanied a correct fact. Meaning still needs verification.
 

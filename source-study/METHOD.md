@@ -20,7 +20,7 @@ The [controller](run_source.py) loaded the original skill in Hermes and replaced
 
 The quote field followed the facts. We requested the entire line to retain negations and corrections. The check required identical text without the line number. Repeating a line to support both request and event counted as two separate transcriptions. Joint quote and fact accuracy requires the right request type and reference line or, for an event, the correct label and date or date absence. This compares outputs with synthetic agent annotations. No human rating took place.
 
-The [scorer](analyze.py) separates raw decisions, common checks for type and dates, and final decisions. Requesting quotes changes instructions, output format and generation length. Compare the common and final stages within a condition to isolate the literal veto. The reference_matches field includes the common checks. The [recheck](recheck.py) separates the rule calculation on reference facts from the veto. Intervals use paired gains and losses across 24 documents. Repetitions measure stability.
+The [scorer](analyze.py) separates raw decisions, common checks for type and dates, and final decisions. Requesting quotes changes instructions, output format and generation length. Compare the common and final stages within a condition to measure how many answers the exact quote check withheld. The reference_matches field includes the common checks. The [recheck](recheck.py) separates the rule calculation on reference facts from the veto. Intervals use paired gains and losses across 24 documents. Repetitions measure stability.
 
 ## Execução local / Local run
 

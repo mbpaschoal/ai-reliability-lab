@@ -2,7 +2,7 @@
 
 [Português](README.pt-BR.md) · [Open the lab](https://mbpaschoal.github.io/ai-reliability-lab/v2/#en) · [Four experiments](benchmark/REPORT.md)
 
-[Does the model copy dates from examples?](source-study/REPORT.md) · Replacing the example date stopped all three models from repeating it on 24 new synthetic requests. Requiring four verbatim quotes per request withheld every decision.
+[Does the model copy dates from examples?](source-study/REPORT.md) · Replacing the example date with DD/MM/AAAA stopped all three models from repeating it on 24 new synthetic requests. Requiring four verbatim quotes per request withheld every decision.
 
 [Can Python make the decision?](fact-study/REPORT.md) · On 24 fresh synthetic requests, Python matched all reference decisions given the correct facts. With model extraction, the final workflow withheld every urgent request in all three families.
 
