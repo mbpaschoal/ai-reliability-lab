@@ -1,0 +1,5 @@
+# Formato livre · Unconstrained decoding
+
+**PT** · Após ver respostas inválidas em H, repetimos apenas a primeira semente do braço livre em H (24 por família). É um diagnóstico exploratório separado. J permanece intacto. Antes de executar, fixamos a normalização permitida em letras minúsculas, redução dos espaços e quebras de linha a um espaço, remoção de espaços externos e de um único ponto final. Sem completar campos ou inferir decisões. Só pontuamos a normalização se os hashes de entrada, tokens e resposta, a semente, a parada e a classificação estrita coincidirem com os originais. Saída cortada permanece inválida. Os resultados primários permanecem inalterados.
+
+**EN** · After observing invalid outputs on H, replay only the first seed for unconstrained words on H, 24 per family. No new J calls. Before replay, allow only lowercasing, whitespace normalization, trimming and removal of a single trailing period. Require matching input, token and output hashes, seed, stop reason and strict code. Reject truncated output. Do not infer missing fields. Keep this exploratory result separate from the original scores.
