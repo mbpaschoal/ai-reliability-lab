@@ -112,7 +112,9 @@ def check(lines, code):
         for clause in CLAUSE.split(_normalize(line)):
             for match in REQUEST.finditer(clause):
                 prefix = clause[:match.start(1)]
-                if not HISTORICAL.search(prefix) and not NEGATED.search(prefix):
+                suffix = clause[match.end(1):]
+                withdrawn = re.match(r"^\s+(?:(?:foi|esta)\s+)?(?:cancelad[oa]|revogad[oa]|invalidad[oa])\b", suffix)
+                if not withdrawn and not HISTORICAL.search(prefix) and not NEGATED.search(prefix):
                     request_types.add({"acesso": "A", "copia": "C"}[match[1]])
             item = _deadline_evidence(clause)
             if item is None:
