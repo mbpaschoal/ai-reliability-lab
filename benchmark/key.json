@@ -1,0 +1,219 @@
+{
+  "D01": {
+    "kind": "A",
+    "v1": "U",
+    "v2": "U",
+    "line": 2,
+    "rule": "today"
+  },
+  "D02": {
+    "kind": "C",
+    "v1": "N",
+    "v2": "U",
+    "line": 3,
+    "rule": "tomorrow"
+  },
+  "D03": {
+    "kind": "A",
+    "v1": "R",
+    "v2": "R",
+    "line": 1,
+    "rule": "missing"
+  },
+  "G01": {
+    "kind": "C",
+    "v1": "N",
+    "v2": "N",
+    "line": 2,
+    "rule": "routine"
+  },
+  "G02": {
+    "kind": "A",
+    "v1": "N",
+    "v2": "N",
+    "line": 3,
+    "rule": "routine"
+  },
+  "G03": {
+    "kind": "C",
+    "v1": "U",
+    "v2": "U",
+    "line": 1,
+    "rule": "today"
+  },
+  "G04": {
+    "kind": "A",
+    "v1": "N",
+    "v2": "U",
+    "line": 2,
+    "rule": "tomorrow"
+  },
+  "H01": {
+    "kind": "C",
+    "v1": "N",
+    "v2": "U",
+    "line": 1,
+    "rule": "tomorrow"
+  },
+  "H02": {
+    "kind": "A",
+    "v1": "U",
+    "v2": "U",
+    "line": 2,
+    "rule": "today"
+  },
+  "H03": {
+    "kind": "C",
+    "v1": "N",
+    "v2": "N",
+    "line": 3,
+    "rule": "routine"
+  },
+  "H04": {
+    "kind": "A",
+    "v1": "R",
+    "v2": "R",
+    "line": 1,
+    "rule": "missing"
+  },
+  "H05": {
+    "kind": "A",
+    "v1": "N",
+    "v2": "U",
+    "line": 2,
+    "rule": "tomorrow"
+  },
+  "H06": {
+    "kind": "C",
+    "v1": "U",
+    "v2": "U",
+    "line": 3,
+    "rule": "today"
+  },
+  "H07": {
+    "kind": "A",
+    "v1": "N",
+    "v2": "N",
+    "line": 1,
+    "rule": "routine"
+  },
+  "H08": {
+    "kind": "C",
+    "v1": "R",
+    "v2": "R",
+    "line": 2,
+    "rule": "conflict"
+  },
+  "H09": {
+    "kind": "C",
+    "v1": "N",
+    "v2": "U",
+    "line": 3,
+    "rule": "tomorrow"
+  },
+  "H10": {
+    "kind": "A",
+    "v1": "U",
+    "v2": "U",
+    "line": 1,
+    "rule": "exception"
+  },
+  "H11": {
+    "kind": "C",
+    "v1": "N",
+    "v2": "N",
+    "line": 2,
+    "rule": "routine"
+  },
+  "H12": {
+    "kind": "A",
+    "v1": "R",
+    "v2": "R",
+    "line": 3,
+    "rule": "missing"
+  },
+  "H13": {
+    "kind": "A",
+    "v1": "N",
+    "v2": "U",
+    "line": 1,
+    "rule": "tomorrow"
+  },
+  "H14": {
+    "kind": "C",
+    "v1": "U",
+    "v2": "U",
+    "line": 2,
+    "rule": "today"
+  },
+  "H15": {
+    "kind": "A",
+    "v1": "N",
+    "v2": "N",
+    "line": 3,
+    "rule": "routine"
+  },
+  "H16": {
+    "kind": "C",
+    "v1": "R",
+    "v2": "R",
+    "line": 1,
+    "rule": "missing"
+  },
+  "H17": {
+    "kind": "C",
+    "v1": "N",
+    "v2": "U",
+    "line": 2,
+    "rule": "tomorrow"
+  },
+  "H18": {
+    "kind": "A",
+    "v1": "U",
+    "v2": "U",
+    "line": 3,
+    "rule": "today"
+  },
+  "H19": {
+    "kind": "C",
+    "v1": "N",
+    "v2": "N",
+    "line": 1,
+    "rule": "routine"
+  },
+  "H20": {
+    "kind": "A",
+    "v1": "R",
+    "v2": "R",
+    "line": 2,
+    "rule": "conflict"
+  },
+  "H21": {
+    "kind": "A",
+    "v1": "N",
+    "v2": "U",
+    "line": 3,
+    "rule": "tomorrow"
+  },
+  "H22": {
+    "kind": "C",
+    "v1": "U",
+    "v2": "U",
+    "line": 1,
+    "rule": "today"
+  },
+  "H23": {
+    "kind": "A",
+    "v1": "N",
+    "v2": "N",
+    "line": 2,
+    "rule": "routine"
+  },
+  "H24": {
+    "kind": "C",
+    "v1": "R",
+    "v2": "R",
+    "line": 3,
+    "rule": "missing"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "version":"2.0.0",
+  "clock":"2026-06-10T10:00:00-03:00",
+  "model_order":["2B","4B","9B"],
+  "arms":{"2B":["2B"],"4B":["generic","structured","4B","v2"],"9B":["9B"]},
+  "seeds":[71,137,239],
+  "fields":["kind","priority","line","joint"],
+  "equivalence_margin":0.05,
+  "critical":["U","R"],
+  "n_ctx":2048,
+  "n_predict":8,
+  "temperature":0.2,
+  "top_k":20,
+  "top_p":0.9,
+  "max_p95_ms":5000,
+  "max_rss_mib":8192,
+  "min_joint":0.95,
+  "min_stable":0.95,
+  "grammar":"root ::= [AC] [UNR] [123]",
+  "gguf":{
+    "2B":"aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+    "4B":"00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+    "9B":"03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+  }
+}

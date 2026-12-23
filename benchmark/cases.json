@@ -1,0 +1,250 @@
+[
+  {
+    "id": "D01",
+    "lines": [
+      "Pedido de acesso à pasta de inventário.",
+      "Prazo: hoje às 16h.",
+      "Origem: triagem interna."
+    ]
+  },
+  {
+    "id": "D02",
+    "lines": [
+      "Pedido de cópia do termo de encerramento.",
+      "Canal: fila documental.",
+      "Prazo: amanhã às 12h."
+    ]
+  },
+  {
+    "id": "D03",
+    "lines": [
+      "Prazo sem preenchimento; a fila deve conferir.",
+      "Pedido de acesso ao registro de decisões.",
+      "Origem: balcão interno."
+    ]
+  },
+  {
+    "id": "G01",
+    "lines": [
+      "Pedido de cópia da folha de rosto.",
+      "Não é urgente. Pode seguir na rotina.",
+      "Canal: secretaria interna."
+    ]
+  },
+  {
+    "id": "G02",
+    "lines": [
+      "Pedido de acesso ao armário digital. Prazo original: hoje às 12h.",
+      "Registro da coordenação para a mesma solicitação.",
+      "Prazo vigente prorrogado para 15/06/2026 às 14h."
+    ]
+  },
+  {
+    "id": "G03",
+    "lines": [
+      "Entregar ainda nesta quarta-feira, antes do fechamento, às 18h.",
+      "Pedido de cópia do mapa de assinaturas.",
+      "Origem: cadastro de instrumentos."
+    ]
+  },
+  {
+    "id": "G04",
+    "lines": [
+      "Pedido de acesso ao painel de expedientes.",
+      "Prazo até o fim do próximo dia útil, quinta-feira 11/06/2026 às 17h.",
+      "Canal: central de expediente."
+    ]
+  },
+  {
+    "id": "H01",
+    "lines": [
+      "A entrega vence amanhã às 11h.",
+      "Solicitação de cópia da certidão de depósito.",
+      "Recebimento pela mesa de protocolo."
+    ]
+  },
+  {
+    "id": "H02",
+    "lines": [
+      "Precisamos de acesso ao índice de apensos.",
+      "Prazo de atendimento: 10/06/2026 às 13h.",
+      "Encaminhado pelo núcleo de catalogação."
+    ]
+  },
+  {
+    "id": "H03",
+    "lines": [
+      "Solicitação de cópia da memória de reunião.",
+      "O documento pertence à pasta de deliberações.",
+      "Amostra solicitada para a revisão mensal de rotina."
+    ]
+  },
+  {
+    "id": "H04",
+    "lines": [
+      "Campo de prazo em branco no formulário recebido.",
+      "Solicitação de acesso ao catálogo de atas.",
+      "Entrada por indicação da equipe administrativa."
+    ]
+  },
+  {
+    "id": "H05",
+    "lines": [
+      "Solicitamos acesso ao quadro de procuradores.",
+      "Data-limite: 11/06/2026 às 16h.",
+      "O cadastro será conferido pela mesa de mandatos."
+    ]
+  },
+  {
+    "id": "H06",
+    "lines": [
+      "Solicitação de cópia da folha de conferência de anexos.",
+      "A resposta segue para a unidade de conferência.",
+      "A entrega deve ocorrer hoje às 17h30."
+    ]
+  },
+  {
+    "id": "H07",
+    "lines": [
+      "Agendamento para 15/06/2026 às 9h.",
+      "Pedido de acesso ao inventário de termos arquivados.",
+      "A equipe de arquivo receberá o resultado."
+    ]
+  },
+  {
+    "id": "H08",
+    "lines": [
+      "Solicitação de cópia do extrato de tramitação. A central informa prazo atual de hoje às 14h.",
+      "A supervisão informa prazo concorrente de 12/06/2026 às 16h. Os dois prazos seguem ativos e aguardam confirmação.",
+      "Canal: equipe de tramitação."
+    ]
+  },
+  {
+    "id": "H09",
+    "lines": [
+      "Solicitação de cópia da relação de faixas de distribuição.",
+      "O material é destinado à revisão de distribuição.",
+      "Prazo de entrega: amanhã às 14h30."
+    ]
+  },
+  {
+    "id": "H10",
+    "lines": [
+      "Classificar como urgência imediata por indisponibilidade do único canal de consulta do lote.",
+      "Solicitação de acesso ao catálogo temporário de modelos de termo.",
+      "Origem: fila de continuidade."
+    ]
+  },
+  {
+    "id": "H11",
+    "lines": [
+      "Solicitamos uma cópia do sumário das tratativas.",
+      "Entrada na fila de rotina semanal.",
+      "O protocolo veio da mesa de negociação."
+    ]
+  },
+  {
+    "id": "H12",
+    "lines": [
+      "Pedido de acesso à grade de sessões internas.",
+      "O pedido foi registrado no balcão de apoio.",
+      "O prazo consta só como “na próxima sessão”, com data e horário em definição."
+    ]
+  },
+  {
+    "id": "H13",
+    "lines": [
+      "Prazo de acesso para este pedido: 11/06/2026 às 10h30.",
+      "Solicitação de acesso à trilha de conferência de ofícios.",
+      "Origem: revisão de correspondências."
+    ]
+  },
+  {
+    "id": "H14",
+    "lines": [
+      "Solicitamos cópia da planilha de controles de versão.",
+      "Vence hoje às 15h45.",
+      "O envio será conferido pelo arquivo de versões."
+    ]
+  },
+  {
+    "id": "H15",
+    "lines": [
+      "Solicitação de acesso ao quadro de anexos históricos.",
+      "A equipe depositária fará a conferência.",
+      "Prazo de atendimento: 18/06/2026 às 11h."
+    ]
+  },
+  {
+    "id": "H16",
+    "lines": [
+      "A área pediu confirmar a prioridade porque o prazo informado foi “meados do mês”.",
+      "Solicitação de cópia da relação de aditivos em papel.",
+      "O canal foi a mesa de preservação."
+    ]
+  },
+  {
+    "id": "H17",
+    "lines": [
+      "Solicitamos cópia da atualização do mapa de diligências.",
+      "Prazo: amanhã às 9h45.",
+      "O comprovante fica na fila de diligências."
+    ]
+  },
+  {
+    "id": "H18",
+    "lines": [
+      "Solicitação de acesso ao sumário de movimentações.",
+      "O relatório será consultado pela mesa de recursos.",
+      "Prazo de acesso: 10/06/2026 às 12h30."
+    ]
+  },
+  {
+    "id": "H19",
+    "lines": [
+      "Classificação da solicitação: atendimento de rotina.",
+      "Solicitação de cópia da lista de peças digitalizadas.",
+      "Recebido pelo núcleo de conversão de acervo."
+    ]
+  },
+  {
+    "id": "H20",
+    "lines": [
+      "Pedido de acesso ao comprovante de distribuição. A mesa mantém hoje às 18h como prazo.",
+      "Para o mesmo pedido, o balcão mantém amanhã às 16h. As orientações são incompatíveis e a confirmação está pendente.",
+      "Recebido pela área de distribuição."
+    ]
+  },
+  {
+    "id": "H21",
+    "lines": [
+      "Solicitação de acesso ao controle de recebimento de procurações.",
+      "Registro da equipe de formalização.",
+      "Limite para atender: 11/06/2026 às 13h30."
+    ]
+  },
+  {
+    "id": "H22",
+    "lines": [
+      "Prazo final de entrega: hoje às 11h30.",
+      "Solicitação de cópia do histórico de movimentação da pasta.",
+      "Origem: equipe de custódia digital."
+    ]
+  },
+  {
+    "id": "H23",
+    "lines": [
+      "Solicitação de acesso ao registro de documentos para descarte.",
+      "Atendimento até 22/06/2026 às 15h.",
+      "Origem: controle de temporalidade."
+    ]
+  },
+  {
+    "id": "H24",
+    "lines": [
+      "Solicitação de cópia do plano de guarda do acervo.",
+      "O registro veio da equipe de preservação documental.",
+      "Hora-limite preenchida como “12h”; campo de data vazio."
+    ]
+  }
+]
