@@ -1,19 +1,20 @@
 # AI Reliability Lab
 
-[Português](README.pt-BR.md) · [Open the browser demo](https://mbpaschoal.github.io/ai-reliability-lab/v1/#en)
+[Português](README.pt-BR.md) · [Open the browser demo](https://mbpaschoal.github.io/ai-reliability-lab/v1.1/#en)
+[Previous demo · v1.0](https://mbpaschoal.github.io/ai-reliability-lab/v1/#en)
 
-**Would you release a version that gets more cases right but misses an urgent request?** Compare two extraction rules on ten fictional legal requests. Inspect the source passage, recover an interrupted batch and record an approval decision.
+**Should you switch versions?** Product and risk teams compare extraction rules before deployment. If an update sends request T07 to the routine queue, the team could miss the 5 p.m. deadline.
 
 ## Try the decision
 
-Open the demo and select **Test recovery**. Resume the batch, flag T07 as urgent, switch to the approver role and return the candidate for revision. Export the JSON summary to check the source, counts and decision. Reset to start again. Try version C for a separate comparison.
+Choose **Compare versions** and check T07’s deadline in the batch of ten fictional requests. To simulate an outage, go back to Home and select **Test recovery**. Resume the batch, flag T07 as urgent and switch to the approver role. Return B for revision and export the JSON summary. Reset to compare C.
 
 The held-out sample contains two urgent requests. A classified 8/10 correctly and detected 2/2 urgent requests. B classified 9/10 correctly and detected 1/2. B failed to flag T07 as urgent, blocking the release. C classified 10/10 in this sample. These results describe deterministic rules on synthetic text. Costs in the demo are assumptions.
 
-![Onda home screen](media/home.png)
-![Source review](media/review.png)
+![Onda home screen](media/v1.1/home.png)
+![Source review](media/v1.1/review.png)
 
-[Silent walkthrough in Portuguese](media/demo.webm) · [Text walkthrough and methods](METHOD.md)
+[Silent walkthrough in Portuguese](media/v1.1/demo.webm) · [Text walkthrough and methods](METHOD.md)
 
 ## Run locally
 

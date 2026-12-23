@@ -1,10 +1,12 @@
 # Método e arquitetura · Method and architecture
 
-[Português](#português) · [English](#english) · [Demo](https://mbpaschoal.github.io/ai-reliability-lab/v1/) · [Credits](CREDITS.md)
+[Português](#português) · [English](#english) · [Demo](https://mbpaschoal.github.io/ai-reliability-lab/v1.1/) · [Credits](CREDITS.md)
 
 ## Português
 
 ### Decisão e amostra
+
+A demonstração v1.1 testa a decisão de substituir uma versão antes da implantação. A triagem de dez pedidos jurídicos é o exemplo. O navegador compara resultados de regras determinísticas já calculados. Os custos são hipotéticos e os papéis são fictícios. O campo `version` do resumo identifica a interface como `1.1.0`. A medição continua vinculada às regras v1 e à mesma reserva sintética.
 
 Uma equipe de risco avalia se deve trocar a regra que identifica urgências na triagem. O corpus sintético contém 20 pedidos. Cinco servem ao desenvolvimento, cinco à regressão e dez à reserva. `cases.json` guarda a fonte e `gold.json` os rótulos independentes. Os arquivos têm hashes fixados em `evaluate.py`. A reserva foi aberta após fixar as regras. Uma nova alteração exigirá outra reserva para medir generalização.
 
@@ -23,7 +25,7 @@ B elimina dois falsos alertas e perde T07, cujo prazo vence hoje às 17h. A regr
 
 - `rules.py` executa regras locais sobre o texto. `evaluate.py` compara os campos, calcula pares e mede tempo de execução local. `evidence.json` registra uma execução de referência. Os tempos variam por máquina.
 - `pilot.py` simula contratos, interrupção, checkpoint, reconciliação e aprovação em memória. Os lotes maiores repetem textos. A restauração rejeita estado inválido e verifica IDs antes da decisão. Os papéis não representam controle de acesso real.
-- `app.py` oferece a interface Streamlit local. `docs/v1/` serve uma simulação estática com cálculos no navegador. Os resultados de extração vêm dos exemplos empacotados. A página recalcula indicadores e premissas econômicas em memória.
+- `app.py` oferece a interface Streamlit local. `docs/v1.1/` serve uma simulação estática com cálculos no navegador. Os resultados de extração vêm dos exemplos empacotados. A página recalcula indicadores e premissas econômicas em memória.
 - No navegador, a expansão exige lote completo com pelo menos uma urgência, zero erros nos três campos, premissas válidas e saldo positivo. O aprovador pode expandir uma candidata elegível, devolver para correção ou interromper. Uma falha crítica impede expansão mesmo quando o saldo hipotético é positivo. Exportar salva um resumo local. Reiniciar limpa o estado da sessão da página.
 
 ### Percurso textual do vídeo
@@ -44,6 +46,8 @@ A avaliação pareada se inspira no [NIST AI RMF, MEASURE](https://nvlpubs.nist.
 
 ## English
 
+The v1.1 demo helps teams decide whether to replace a version before deployment. Legal triage is the example. The browser compares precomputed outputs from deterministic rules. Costs are hypothetical and roles are fictional. The exported `version` field identifies the interface as `1.1.0`. The measurements still refer to the v1 rules and the same synthetic holdout.
+
 ### Decision and sample
 
 A risk team decides whether to replace the rule that flags urgent requests. The synthetic corpus has 20 requests. Five are for development, five for regression and ten are held out. `cases.json` contains sources and `gold.json` contains independent labels. `evaluate.py` pins their hashes. The held-out set was opened after the rules were fixed. Future changes need a new holdout to assess generalization.
@@ -63,7 +67,7 @@ B removes two false alerts and misses T07, due today at 5 p.m. The project rule 
 
 `rules.py` runs local rules. `evaluate.py` compares fields, records paired differences and measures local runtime. `evidence.json` contains a reference run. Timing varies by machine. `pilot.py` simulates contracts, interruption, checkpoints, reconciliation and approval in memory. Larger batches repeat texts. Invalid checkpoints are rejected. Roles provide no real access control.
 
-`app.py` provides the local Streamlit workspace. `docs/v1/` runs a static browser simulation using packaged extraction results and recalculated indicators. Browser expansion requires a complete batch with at least one urgent request, no errors across all three fields, valid inputs and a positive net benefit. The approver can expand an eligible candidate, return it for revision or stop. A critical miss blocks expansion even with positive hypothetical returns. Export saves a local summary. Reset clears the page session.
+`app.py` provides the local Streamlit workspace. `docs/v1.1/` runs a static browser simulation using packaged extraction results and recalculated indicators. Browser expansion requires a complete batch with at least one urgent request, no errors across all three fields, valid inputs and a positive net benefit. The approver can expand an eligible candidate, return it for revision or stop. A critical miss blocks expansion even with positive hypothetical returns. Export saves a local summary. Reset clears the page session.
 
 ### Video walkthrough
 
