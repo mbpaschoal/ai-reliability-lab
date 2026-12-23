@@ -1,0 +1,19 @@
+{
+  "fact-study/PLAN.md": "c7607b1cb791a18cef3c7769eb822e46f39f390fef2da2afc46c3f13c2d22ee2",
+  "fact-study/holdout.json": "a15fb250f4d944951783b2615765e3b6b0767efa58e7f2fdcdb51b08ad4f0b3f",
+  "fact-study/worker.py": "5e5e62aa4fe593631579097e69c9f0ae1ebebdc5c5a40ed7f61b68c25de124d1",
+  "fact-study/policy.py": "5e063fe5d26762f8938e8f31e4e419b335b769ff08fdf14f3c4f604dee28bdb7",
+  "fact-study/extraction.md": "52425e1971c6231725cc7b0141deaa5d0a224bcceb4b7ae1d44b8f564652a493",
+  "fact-study/design.py": "dccbf3752ded09a536c8fb17f3b1acb0b2a752cecea55bb9cd5906458bd4b98e",
+  "fact-study/receipts.py": "c3d6d7503a2778662319a653eef414631698a3dd056b0e096a0c44c69f12d70a",
+  "fact-study/score_facts.py": "55962322041120c077809a5c96347ea2da22e1a7434329d602280b04b7ed50e0",
+  "benchmark/business-rules-v1.md": "400f93d4a46b1fef9236239588cb144752ca11303495504f8eb5a8ef96c853ef",
+  "benchmark/context.py": "5bfca5a7f5fc9477821c19d552cce823f7a4d2686abd80f1134eb803fa3de089",
+  "benchmark/protocol.json": "9f2299fb40c69d948058269a764254623e4ab8f7a8c32f26275b2ec819924707",
+  "benchmark/run_local.py": "c8dffdb8266d2849cc35c0929ebe6b57af27e0be2a2dbb016405091436de4150",
+  "benchmark/score.py": "8e3be11aa4ec0579e954e2355c628ab02244fa2c4ddca2d0c7f3be99821df437",
+  "agent-study/experiment.py": "a24b9b0aac7ab35c736d36c5d9231ccf97965140e4d3a377e0fe2391be1c741d",
+  "agent-study/workflow.py": "7351c7f92a54d68cfcb13d56f4a15b5f13db4a5b638334a468b5d0a9e62db1f9",
+  "agent-study/validator.py": "94413bd40d9a5b8874737e148d32fbf33c146468a8f3ac59247d769c97f8e73e",
+  "diagnostic/run.py": "c45de4092ce1a60e9e8de1fb7f705304201d21ed981b795f6d0889ede0615b0a"
+}
