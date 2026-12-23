@@ -2,7 +2,9 @@
 
 [Português](README.pt-BR.md) · [Open the lab](https://mbpaschoal.github.io/ai-reliability-lab/v2/#en) · [Four experiments](benchmark/REPORT.md)
 
-[Three-family diagnostic](diagnostic/REPORT.md) · Separate local experiment with Qwen, Granite and Phi. The v2 demo replays the original Qwen study.
+[Hermes study](agent-study/REPORT.md) · How did skill loading, two-stage extraction and local checks affect the 12 new cases?
+
+[Three-family diagnostic](diagnostic/REPORT.md) · Earlier study of wording and output formats. The v2 demo replays the original Qwen study.
 
 **Your company documented its procedures. How can you tell if AI actually follows them?**
 

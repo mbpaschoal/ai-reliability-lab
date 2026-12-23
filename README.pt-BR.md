@@ -2,7 +2,9 @@
 
 [English](README.md) · [Abrir o laboratório](https://mbpaschoal.github.io/ai-reliability-lab/v2/) · [Estudo dos quatro experimentos](benchmark/REPORT.md)
 
-[Diagnóstico com três famílias](diagnostic/REPORT.md) · Experimento local separado com Qwen, Granite e Phi. A demonstração v2 reproduz o estudo original com Qwen.
+[Estudo com Hermes](agent-study/REPORT.md) · O que mudou nos 12 casos inéditos com a skill, a extração em etapas e a validação local?
+
+[Diagnóstico com três famílias](diagnostic/REPORT.md) · Estudo anterior de instruções e formatos. A demonstração v2 reproduz o estudo original com Qwen.
 
 **Sua empresa documentou os procedimentos. Como saber se a IA realmente os está seguindo?**
 

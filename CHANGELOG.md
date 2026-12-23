@@ -1,5 +1,10 @@
 # Alterações · Changelog
 
+## 2.2.0
+
+- [Hermes em ambiente isolado](agent-study/REPORT.md). Quatro fluxos locais com três famílias, 40 pedidos conhecidos e 12 inéditos. Resultados de abstenção, erros e custo de revisão em quantidade de casos. O navegador continua na v2.
+- [Isolated Hermes study](agent-study/REPORT.md). Four local workflows across three model families, 40 familiar requests and 12 fresh ones. Reports abstentions, errors and review workload in cases. The browser demo stays on v2.
+
 ## 2.1.0
 
 - [Diagnóstico](diagnostic/REPORT.md) com três famílias, 24 pedidos conhecidos e 12 inéditos. Comparações pareadas de instruções e formatos. A demonstração v2 e as medições anteriores continuam intactas.
