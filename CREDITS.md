@@ -78,3 +78,12 @@ Referências de método, consultadas em 23/12/2026, sem reprodução de conteúd
 - NIST, [TAC KBP 2012 Assessment Guidelines v3.1](https://www.nist.gov/tac/2012/KBP/task_guidelines/TAC_KBP_Assessment_Guidelines_V3.1.pdf), pp. 4, 11, 14. Avaliar valor e fonte separadamente / assess values and supporting evidence separately.
 - NIST, [AI RMF Playbook, MEASURE 1.3](https://airc.nist.gov/airmf-resources/playbook/measure/). Revisão independente / independent review.
 - ggml-org, [llama.cpp b12969, GBNF](https://github.com/ggml-org/llama.cpp/blob/b12969/grammars/README.md), MIT. Restrições de saída / output constraints.
+
+## FACT02 · v2.4.0
+
+Mesmas ferramentas, pesos e licenças de FACT01, sem redistribuição. Pedidos sintéticos e código do estudo criados com auxílio de IA. Same tools, weights and licenses as FACT01, without redistribution. Synthetic requests and study code created with AI assistance.
+
+Referências de método consultadas em 23/12/2026, sem reprodução. Method references consulted on 23 December 2026, with no material reproduced.
+
+- NIST/SEMATECH, e-Handbook of Statistical Methods, [§5.3.3.3](https://www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm), [§5.5.9.4](https://itl.nist.gov/div898/handbook/pri/section5/pri594.htm). Desenho fatorial e interação / factorial design and interaction.
+- Gao et al., [Enabling Large Language Models to Generate Text with Citations](https://aclanthology.org/2023.emnlp-main.398/), EMNLP 2023, §3.3. Separar presença da citação e suporte ao fato / distinguish quote presence from factual support.

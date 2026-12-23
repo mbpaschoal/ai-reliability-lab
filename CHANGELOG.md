@@ -1,5 +1,10 @@
 # Alterações · Changelog
 
+## 2.4.0
+
+- [Datas e fontes](source-study/REPORT.md). Duas mudanças testadas separadamente e em conjunto. Revisão humana mantida.
+- [Dates and sources](source-study/REPORT.md). Two changes tested separately and together. Human review remains necessary.
+
 ## 2.3.0
 
 - [Extração com IA e decisão em Python](fact-study/REPORT.md) em 24 novos pedidos fictícios. O Hermes coordenou o teste local. A demonstração v2 permanece igual.
