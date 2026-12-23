@@ -1,0 +1,286 @@
+{
+  "version": "1.0",
+  "python": "3.9.6",
+  "machine": "arm64",
+  "system": "Darwin",
+  "extraction": {
+    "A": {
+      "median_ns": 10708.0,
+      "p95_ns": 11500,
+      "runs": 100,
+      "cases_per_run": 10
+    },
+    "B": {
+      "median_ns": 11020.5,
+      "p95_ns": 11750,
+      "runs": 100,
+      "cases_per_run": 10
+    },
+    "C": {
+      "median_ns": 11042.0,
+      "p95_ns": 11833,
+      "runs": 100,
+      "cases_per_run": 10
+    }
+  },
+  "splits": {
+    "D": {
+      "A": {
+        "n": 5,
+        "correct": 13,
+        "by_field": {
+          "urgent": [
+            "D03",
+            "D05"
+          ],
+          "action": [],
+          "quote": []
+        },
+        "recall": [
+          2,
+          2
+        ],
+        "precision": [
+          2,
+          4
+        ],
+        "missed": 0,
+        "false_alerts": 2,
+        "abstentions": 0,
+        "eligible": false,
+        "simulated_brl_cents": 50,
+        "gain": [],
+        "loss": []
+      },
+      "B": {
+        "n": 5,
+        "correct": 14,
+        "by_field": {
+          "urgent": [
+            "D02"
+          ],
+          "action": [],
+          "quote": []
+        },
+        "recall": [
+          1,
+          2
+        ],
+        "precision": [
+          1,
+          1
+        ],
+        "missed": 1,
+        "false_alerts": 0,
+        "abstentions": 0,
+        "eligible": false,
+        "simulated_brl_cents": 20,
+        "gain": [
+          "D03",
+          "D05"
+        ],
+        "loss": [
+          "D02"
+        ]
+      },
+      "C": {
+        "n": 5,
+        "correct": 15,
+        "by_field": {
+          "urgent": [],
+          "action": [],
+          "quote": []
+        },
+        "recall": [
+          2,
+          2
+        ],
+        "precision": [
+          2,
+          2
+        ],
+        "missed": 0,
+        "false_alerts": 0,
+        "abstentions": 0,
+        "eligible": true,
+        "simulated_brl_cents": 40,
+        "gain": [
+          "D03",
+          "D05"
+        ],
+        "loss": []
+      }
+    },
+    "R": {
+      "A": {
+        "n": 5,
+        "correct": 14,
+        "by_field": {
+          "urgent": [
+            "R04"
+          ],
+          "action": [],
+          "quote": []
+        },
+        "recall": [
+          2,
+          2
+        ],
+        "precision": [
+          2,
+          3
+        ],
+        "missed": 0,
+        "false_alerts": 1,
+        "abstentions": 0,
+        "eligible": false,
+        "simulated_brl_cents": 50,
+        "gain": [],
+        "loss": []
+      },
+      "B": {
+        "n": 5,
+        "correct": 14,
+        "by_field": {
+          "urgent": [
+            "R03"
+          ],
+          "action": [],
+          "quote": []
+        },
+        "recall": [
+          1,
+          2
+        ],
+        "precision": [
+          1,
+          1
+        ],
+        "missed": 1,
+        "false_alerts": 0,
+        "abstentions": 0,
+        "eligible": false,
+        "simulated_brl_cents": 20,
+        "gain": [
+          "R04"
+        ],
+        "loss": [
+          "R03"
+        ]
+      },
+      "C": {
+        "n": 5,
+        "correct": 15,
+        "by_field": {
+          "urgent": [],
+          "action": [],
+          "quote": []
+        },
+        "recall": [
+          2,
+          2
+        ],
+        "precision": [
+          2,
+          2
+        ],
+        "missed": 0,
+        "false_alerts": 0,
+        "abstentions": 0,
+        "eligible": true,
+        "simulated_brl_cents": 40,
+        "gain": [
+          "R04"
+        ],
+        "loss": []
+      }
+    },
+    "T": {
+      "A": {
+        "n": 10,
+        "correct": 28,
+        "by_field": {
+          "urgent": [
+            "T02",
+            "T06"
+          ],
+          "action": [],
+          "quote": []
+        },
+        "recall": [
+          2,
+          2
+        ],
+        "precision": [
+          2,
+          4
+        ],
+        "missed": 0,
+        "false_alerts": 2,
+        "abstentions": 0,
+        "eligible": false,
+        "simulated_brl_cents": 100,
+        "gain": [],
+        "loss": []
+      },
+      "B": {
+        "n": 10,
+        "correct": 29,
+        "by_field": {
+          "urgent": [
+            "T07"
+          ],
+          "action": [],
+          "quote": []
+        },
+        "recall": [
+          1,
+          2
+        ],
+        "precision": [
+          1,
+          1
+        ],
+        "missed": 1,
+        "false_alerts": 0,
+        "abstentions": 0,
+        "eligible": false,
+        "simulated_brl_cents": 40,
+        "gain": [
+          "T02",
+          "T06"
+        ],
+        "loss": [
+          "T07"
+        ]
+      },
+      "C": {
+        "n": 10,
+        "correct": 30,
+        "by_field": {
+          "urgent": [],
+          "action": [],
+          "quote": []
+        },
+        "recall": [
+          2,
+          2
+        ],
+        "precision": [
+          2,
+          2
+        ],
+        "missed": 0,
+        "false_alerts": 0,
+        "abstentions": 0,
+        "eligible": true,
+        "simulated_brl_cents": 80,
+        "gain": [
+          "T02",
+          "T06"
+        ],
+        "loss": []
+      }
+    }
+  }
+}
