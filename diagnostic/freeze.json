@@ -1,0 +1,14 @@
+{
+  "benchmark/context.py": "5bfca5a7f5fc9477821c19d552cce823f7a4d2686abd80f1134eb803fa3de089",
+  "benchmark/run_local.py": "c8dffdb8266d2849cc35c0929ebe6b57af27e0be2a2dbb016405091436de4150",
+  "benchmark/score.py": "8e3be11aa4ec0579e954e2355c628ab02244fa2c4ddca2d0c7f3be99821df437",
+  "benchmark/business-rules-v1.md": "400f93d4a46b1fef9236239588cb144752ca11303495504f8eb5a8ef96c853ef",
+  "benchmark/business-rules-v2.md": "5f2c70fd1fbd89a08487c680b1be512d01ec1c86975957978590331b0c6ab2cb",
+  "benchmark/protocol.json": "9f2299fb40c69d948058269a764254623e4ab8f7a8c32f26275b2ec819924707",
+  "benchmark/cases.json": "360468f9268f50631964d57ae407ad02043ca50a226d73b1b8b1cd65dc3e16f6",
+  "benchmark/key.json": "1acd0b1c5cd70acb0b4a3ab7904a690abd56f4400841b968d64529663a9e71f2",
+  "benchmark/PLAN.md": "5144ecea756fe0f2e8a9a312a99f8c6910926a1e8dcaae8d9d8f101c3c3de740",
+  "diagnostic/run.py": "f8df8341a6961ccc5433cd4223670cd470cd3d198860ab3c1ae1b1df6d325ddd",
+  "diagnostic/holdout.json": "f9dd4b116789a079e1bdc81e60a6bd658111087feec0e03f61c06bffa8f95d82",
+  "diagnostic/PLAN.md": "405db1bc0187ff96cfc681ff7ae99d576b0a2cb3de96f123f2347186ba69faae"
+}

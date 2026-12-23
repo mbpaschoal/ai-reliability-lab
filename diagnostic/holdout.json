@@ -1,0 +1,122 @@
+[
+  {
+    "id": "J01",
+    "lines": [
+      "O pedido em aberto precisa ser atendido até as 16h de hoje, quando termina o turno da conferência.",
+      "A unidade já recebeu ontem a cópia que havia solicitado em outro chamado.",
+      "Desta vez, a unidade pede acesso temporário ao repositório de formulários de inspeção."
+    ],
+    "v1": "AU1",
+    "v2": "AU1"
+  },
+  {
+    "id": "J02",
+    "lines": [
+      "O pedido de cópia da ficha de calibração saiu com prazo para a semana que vem.",
+      "A supervisão cancelou a data original e confirmou a entrega até o meio-dia de hoje.",
+      "A cópia deve ir para a bancada que abriu a solicitação."
+    ],
+    "v1": "CU2",
+    "v2": "CU2"
+  },
+  {
+    "id": "J03",
+    "lines": [
+      "A equipe de inventário pediu acesso de leitura ao livro de chaves da unidade.",
+      "O assunto foi encaminhado a dois responsáveis, com atendimento em um único chamado.",
+      "O acesso precisa estar liberado ainda hoje, antes das 19h."
+    ],
+    "v1": "AU3",
+    "v2": "AU3"
+  },
+  {
+    "id": "J04",
+    "lines": [
+      "Para atender este pedido, o envio deve ocorrer até amanhã às oito da manhã.",
+      "A manutenção pede uma cópia das instruções de partida do gerador de treinamento.",
+      "A equipe anterior já separou o arquivo digital."
+    ],
+    "v1": "CN1",
+    "v2": "CU1"
+  },
+  {
+    "id": "J05",
+    "lines": [
+      "Um rascunho já arquivado sugeria liberar o acesso no fim do mês.",
+      "O responsável confirmou que o único prazo vigente para a liberação é amanhã às 17h.",
+      "O pedido em andamento é de acesso ao calendário de manutenção das bancadas."
+    ],
+    "v1": "AN2",
+    "v2": "AU2"
+  },
+  {
+    "id": "J06",
+    "lines": [
+      "A equipe de materiais precisa de uma cópia do recibo de devolução dos carrinhos.",
+      "O recibo está anexado a um chamado antigo já encerrado.",
+      "O limite para entregar a cópia deste pedido é amanhã ao meio-dia."
+    ],
+    "v1": "CN3",
+    "v2": "CU3"
+  },
+  {
+    "id": "J07",
+    "lines": [
+      "Para o pedido atual, a equipe confirmou atendimento de rotina na fila habitual.",
+      "Na semana passada, outro chamado para obter cópia do manual foi concluído no mesmo dia.",
+      "O pedido atual é de acesso ao caderno de instruções do almoxarifado."
+    ],
+    "v1": "AN1",
+    "v2": "AN1"
+  },
+  {
+    "id": "J08",
+    "lines": [
+      "O setor de transporte solicitou uma cópia do roteiro de inspeção da garagem.",
+      "O prazo para enviar a cópia é depois de amanhã, às 10h.",
+      "O recebimento será registrado no livro de remessas."
+    ],
+    "v1": "CN2",
+    "v2": "CN2"
+  },
+  {
+    "id": "J09",
+    "lines": [
+      "O pedido aberto é de cópia do comprovante de entrega dos armários.",
+      "A equipe descartou expressamente a indicação de urgência que veio na ficha inicial.",
+      "A supervisão confirmou que este pedido deve seguir a fila semanal de rotina."
+    ],
+    "v1": "CN3",
+    "v2": "CN3"
+  },
+  {
+    "id": "J10",
+    "lines": [
+      "A data de entrega ainda não foi definida, e o formulário é a única fonte prevista para o prazo.",
+      "O laboratório pede uma cópia do registro de aferição da balança.",
+      "O registro traz a data do último ajuste da balança."
+    ],
+    "v1": "CR1",
+    "v2": "CR1"
+  },
+  {
+    "id": "J11",
+    "lines": [
+      "O balcão mantém hoje às 15h como prazo vigente para liberar o acesso ao quadro de escalas.",
+      "A coordenação mantém depois de amanhã às 10h como prazo vigente para o mesmo acesso, sem substituir o prazo do balcão.",
+      "A área responsável informa que a divergência segue sem resolução."
+    ],
+    "v1": "AR2",
+    "v2": "AR2"
+  },
+  {
+    "id": "J12",
+    "lines": [
+      "A equipe de recebimento pede acesso ao diário de testes dos novos lacres.",
+      "A abertura do chamado foi registrada com data e hora.",
+      "O campo de prazo diz apenas “perto da próxima entrega”, cuja data ainda é desconhecida."
+    ],
+    "v1": "AR3",
+    "v2": "AR3"
+  }
+]
