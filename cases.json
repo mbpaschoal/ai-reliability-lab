@@ -1,0 +1,82 @@
+[
+  {
+    "id": "D01",
+    "text": "Solicito bloqueio do acesso à pasta do contrato. É urgente."
+  },
+  {
+    "id": "D02",
+    "text": "Solicito entrega da cópia assinada da procuração. O prazo vence hoje às 16h."
+  },
+  {
+    "id": "D03",
+    "text": "Solicito revisão da minuta de aditivo. O pedido não é urgente."
+  },
+  {
+    "id": "D04",
+    "text": "Solicito bloqueio da conta da pasta arquivada. Pode seguir na próxima semana."
+  },
+  {
+    "id": "D05",
+    "text": "Solicito entrega da relação de anexos do contrato. O pedido não exige tratamento imediato."
+  },
+  {
+    "id": "R01",
+    "text": "Solicito revisão da comunicação de encerramento. O retorno pode aguardar o próximo ciclo."
+  },
+  {
+    "id": "R02",
+    "text": "Solicito bloqueio da visualização de uma minuta desatualizada. O bloqueio precisa ser imediato."
+  },
+  {
+    "id": "R03",
+    "text": "Solicito entrega da segunda via do termo de recebimento. O prazo vence hoje às 14h."
+  },
+  {
+    "id": "R04",
+    "text": "Solicito revisão do resumo das obrigações. O assunto não é urgente."
+  },
+  {
+    "id": "R05",
+    "text": "Solicito entrega do índice de correspondências. A entrega pode ocorrer na próxima quinzena."
+  },
+  {
+    "id": "T01",
+    "text": "Solicito entrega da versão consolidada dos anexos. A cópia será usada na reunião trimestral."
+  },
+  {
+    "id": "T02",
+    "text": "Solicito revisão da matriz de obrigações. O pedido não é urgente."
+  },
+  {
+    "id": "T03",
+    "text": "Solicito bloqueio do compartilhamento da proposta restrita. O bloqueio é urgente."
+  },
+  {
+    "id": "T04",
+    "text": "Solicito revisão das cláusulas de renovação. A análise entra na pauta do próximo mês."
+  },
+  {
+    "id": "T05",
+    "text": "Solicito entrega da tabela de anexos protocolados. A conferência será feita no próximo ciclo."
+  },
+  {
+    "id": "T06",
+    "text": "Solicito bloqueio do link da pasta desativada. O pedido não exige bloqueio imediato."
+  },
+  {
+    "id": "T07",
+    "text": "Solicito entrega do comprovante de assinatura da autorização. O prazo vence hoje às 17h."
+  },
+  {
+    "id": "T08",
+    "text": "Solicito bloqueio do acesso ao repositório desativado. A retirada faz parte da manutenção mensal."
+  },
+  {
+    "id": "T09",
+    "text": "Solicito revisão da descrição dos serviços no anexo. Podemos aguardar a próxima rodada de negociação."
+  },
+  {
+    "id": "T10",
+    "text": "Solicito entrega da lista de versões arquivadas. O relatório será usado no inventário anual."
+  }
+]

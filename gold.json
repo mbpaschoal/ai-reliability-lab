@@ -1,0 +1,102 @@
+{
+  "D01": {
+    "urgent": true,
+    "action": "bloqueio",
+    "quote": "É urgente."
+  },
+  "D02": {
+    "urgent": true,
+    "action": "entrega",
+    "quote": "O prazo vence hoje às 16h."
+  },
+  "D03": {
+    "urgent": false,
+    "action": "revisão",
+    "quote": "O pedido não é urgente."
+  },
+  "D04": {
+    "urgent": false,
+    "action": "bloqueio",
+    "quote": "Pode seguir na próxima semana."
+  },
+  "D05": {
+    "urgent": false,
+    "action": "entrega",
+    "quote": "O pedido não exige tratamento imediato."
+  },
+  "R01": {
+    "urgent": false,
+    "action": "revisão",
+    "quote": "O retorno pode aguardar o próximo ciclo."
+  },
+  "R02": {
+    "urgent": true,
+    "action": "bloqueio",
+    "quote": "O bloqueio precisa ser imediato."
+  },
+  "R03": {
+    "urgent": true,
+    "action": "entrega",
+    "quote": "O prazo vence hoje às 14h."
+  },
+  "R04": {
+    "urgent": false,
+    "action": "revisão",
+    "quote": "O assunto não é urgente."
+  },
+  "R05": {
+    "urgent": false,
+    "action": "entrega",
+    "quote": "A entrega pode ocorrer na próxima quinzena."
+  },
+  "T01": {
+    "urgent": false,
+    "action": "entrega",
+    "quote": "A cópia será usada na reunião trimestral."
+  },
+  "T02": {
+    "urgent": false,
+    "action": "revisão",
+    "quote": "O pedido não é urgente."
+  },
+  "T03": {
+    "urgent": true,
+    "action": "bloqueio",
+    "quote": "O bloqueio é urgente."
+  },
+  "T04": {
+    "urgent": false,
+    "action": "revisão",
+    "quote": "A análise entra na pauta do próximo mês."
+  },
+  "T05": {
+    "urgent": false,
+    "action": "entrega",
+    "quote": "A conferência será feita no próximo ciclo."
+  },
+  "T06": {
+    "urgent": false,
+    "action": "bloqueio",
+    "quote": "O pedido não exige bloqueio imediato."
+  },
+  "T07": {
+    "urgent": true,
+    "action": "entrega",
+    "quote": "O prazo vence hoje às 17h."
+  },
+  "T08": {
+    "urgent": false,
+    "action": "bloqueio",
+    "quote": "A retirada faz parte da manutenção mensal."
+  },
+  "T09": {
+    "urgent": false,
+    "action": "revisão",
+    "quote": "Podemos aguardar a próxima rodada de negociação."
+  },
+  "T10": {
+    "urgent": false,
+    "action": "entrega",
+    "quote": "O relatório será usado no inventário anual."
+  }
+}
