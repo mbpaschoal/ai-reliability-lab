@@ -1,0 +1,110 @@
+[
+  {
+    "id": "K01",
+    "lines": [
+      "A vistoria do jardim experimental precisa de uma cópia do esquema de irrigação.",
+      "O esquema tem a data de sua última revisão no rodapé.",
+      "O pedido registra como data-limite 'no encerramento da irrigação', mas o encerramento ainda não foi agendado."
+    ],
+    "v1": "CR3"
+  },
+  {
+    "id": "K02",
+    "lines": [
+      "O acesso ao mural de montagem do planetário estava previsto para sexta-feira da semana que vem.",
+      "Retificação da produção: substitui-se a data anterior pelo limite de hoje às 14h20 para liberar o acesso.",
+      "A liberação será registrada pelo turno de montagem."
+    ],
+    "v1": "AU2"
+  },
+  {
+    "id": "K03",
+    "lines": [
+      "A entrega da cópia deste pedido vence daqui a quatro dias, às 15h.",
+      "A oficina de cerâmica solicitou uma cópia da ficha de queima do lote de teste.",
+      "O aviso de entrega até hoje pertence ao protocolo anterior, que já foi encerrado."
+    ],
+    "v1": "CN1"
+  },
+  {
+    "id": "K04",
+    "lines": [
+      "A bilheteria solicita acesso de leitura à planilha de ocupação do teatro de ensaio.",
+      "O chamado indicava liberar o acesso hoje às 15h.",
+      "A produção prorrogou oficialmente a liberação: o prazo de hoje perdeu a validade e o novo limite é amanhã às 11h."
+    ],
+    "v1": "AN3"
+  },
+  {
+    "id": "K05",
+    "lines": [
+      "A entrega ainda está pendente e o prazo oficial venceu ontem às 16h.",
+      "A expedição pede uma cópia do boletim de pesagem do palete de treinamento.",
+      "A conferência voltou a verificar o protocolo nesta manhã."
+    ],
+    "v1": "CU1"
+  },
+  {
+    "id": "K06",
+    "lines": [
+      "Para o pedido de acesso ao mapa de estações de áudio, o estúdio mantém o limite de hoje às 18h.",
+      "Para esse mesmo acesso, a direção mantém amanhã às 10h como limite obrigatório.",
+      "Os dois limites estão vigentes e ficou pendente decidir qual deles vale."
+    ],
+    "v1": "AR2"
+  },
+  {
+    "id": "K07",
+    "lines": [
+      "A costura solicita uma cópia da tabela de medidas dos figurinos de ensaio.",
+      "O balcão confirmou que a cópia deve seguir o atendimento de rotina.",
+      "A pessoa que abriu o pedido negou que haja prazo para hoje."
+    ],
+    "v1": "CN2"
+  },
+  {
+    "id": "K08",
+    "lines": [
+      "O empréstimo de equipamentos solicita acesso à escala de devolução da sala de projeção.",
+      "A equipe responsável pode habilitar a consulta remota.",
+      "A consulta precisa ser liberada antes que o plantão desta noite termine hoje às 22h."
+    ],
+    "v1": "AU3"
+  },
+  {
+    "id": "K09",
+    "lines": [
+      "O campo de prazo está ilegível na confirmação recebida, a única fonte da data-limite.",
+      "A equipe de cenografia solicitou uma cópia do roteiro de desmontagem da exposição piloto.",
+      "O roteiro foi emitido ontem, conforme consta no cabeçalho do próprio documento."
+    ],
+    "v1": "CR1"
+  },
+  {
+    "id": "K10",
+    "lines": [
+      "O limite para liberar a consulta é 12/06/2026 às 16h.",
+      "Hoje, 10/06/2026, a reserva técnica pediu acesso ao catálogo de tintas para restauro.",
+      "O catálogo inclui datas de validade para cada tinta."
+    ],
+    "v1": "AN1"
+  },
+  {
+    "id": "K11",
+    "lines": [
+      "A proposta de solicitar acesso à planilha de remessas da maquete foi descartada.",
+      "Para o pedido atual, o material deve chegar até o fechamento de hoje às 17h.",
+      "A pessoa responsável pediu apenas uma cópia da página que identifica os volumes."
+    ],
+    "v1": "CU2"
+  },
+  {
+    "id": "K12",
+    "lines": [
+      "O apoio de campo precisa de acesso ao quadro de empréstimo dos instrumentos de amostragem.",
+      "O protocolo foi distribuído para a equipe de apoio sem o detalhamento do perfil.",
+      "O prazo é hoje para acesso presencial e daqui a dois dias para acesso remoto, mas o perfil aplicável ainda está em aberto."
+    ],
+    "v1": "AR3"
+  }
+]

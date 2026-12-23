@@ -1,0 +1,20 @@
+# Hermes · Protocolo prévio / Preregistered design
+
+**PT** · Avaliar o uso do procedimento v1 para extrair tipo, prioridade e linha da evidência em três famílias, sem ativar uma decisão real. G contém 4 regressões conhecidas, H e J têm 24 e 12 casos já vistos. K contém 12 casos inéditos criados por QA e conferidos por um revisor antes da inferência. Somente K serve como reserva nova. Não há anotação humana. A projeção para o executor contém somente três linhas por pedido. Cada chamada recebe o procedimento e o pedido sem conversa anterior. D01–D03 ficam fora da avaliação.
+
+**EN** · Compare four workflows using v1 and three model families. G covers four known regressions. H and J are previous sets of 24 and 12 examples. K is the only new holdout, with 12 cases written and checked by separate agents before inference. No human annotation. Project only the three document lines into the worker. Each turn receives the policy and the current task with no previous chat history. D01–D03 are for development only.
+
+|Fluxo / Arm|Execução|Execution|
+|---|---|---|
+|A|Markdown direto, código de três caracteres|Direct Markdown with a compact triple|
+|B|Mesma tarefa e código com a skill pré-carregada no Hermes|Same task and code with the native preloaded Hermes skill|
+|C|Hermes extrai tipo e linha em palavras. Outra chamada decide a prioridade vendo o pedido e a seleção|Hermes extracts type and line in words. A second turn sees the document and selection and decides priority|
+|D|Reutiliza C. Duas ferramentas via registro do Hermes recalculam datas reconhecidas na linha sugerida e conferem a proposta. Falta de suporte causa abstenção|Reuse C. Two tools dispatched through the Hermes registry recompute supported dates on the proposed line and verify the proposal. Insufficient support means abstention|
+
+**Controles** · B–A mede a combinação de carregamento e enquadramento da skill. C–B mistura decomposição e vocabulário. D–C mede o efeito conjunto das ferramentas sobre a mesma resposta. Separar o cálculo da conferência com o resultado intermediário. O agente não escolhe ferramentas livremente. O controlador aciona duas funções fixas e locais. Não extrapolar para o perfil pessoal, o Hermes padrão ou outros fornecedores.
+
+**Controls** · B–A combines loading and framing. C–B combines task decomposition and vocabulary. D–C measures both tools applied to exactly the same output. Score the intermediate proposal separately. The controller invokes two fixed functions. No autonomous tool selection. Results do not describe a personal profile, default Hermes chat or other providers.
+
+- Same three Q4_K_M files and hashes as [DIAG01](../diagnostic/run.py), fixed llama.cpp b12969. One server at a time. Context 65,536, KV cache Q8_0, flash attention on, four threads, max 32 output tokens per turn. Same sampling as [v2](../benchmark/protocol.json). Use one independent AIAgent instance per model, an explicit system prompt, no general tools, no external requests, no incoming credentials. Private Unix socket only. Warm up on development cases in a separate process. Do not compare runtimes directly with earlier studies.
+- Randomize the 52 documents with Python 3.9 Random(2206). Reverse order for seed 137. Rotate ABC, BCA, CAB by position plus repetition. Reuse C for D. Seeds 71, 137 and 239. Primary outcome is exact triple on the first seed. Report paired discordance by field, same illustrative 90% limits and ±5 pp margin as [v2](../benchmark/PLAN.md). Do not count repeated cases as independent.
+- Count abstention as incorrect for all fields. Also measure coverage, exact matches among accepted outputs and wrong accepted triples. R is a positive prediction of mandatory review, not abstention. Any missed U or R, invalid response or abstention on any seed vetoes automation. Minimum 95% full matches and 95% stable identical valid triples. End-to-end p95 per request at most 5 seconds, sampled server RSS below 8 GiB. Stop on incomplete receipts, mismatched context or unexpected tool use. Preserve failed attempts and repeat only a failed run in a fresh output file. Never adjust on K. No real data or live deployment.

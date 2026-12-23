@@ -1,0 +1,17 @@
+{
+  "agent-study/experiment.py": "a24b9b0aac7ab35c736d36c5d9231ccf97965140e4d3a377e0fe2391be1c741d",
+  "agent-study/validator.py": "b2a1229b60aaf3d6af0dd40c679a13096cee0a22e0fd9c90e050416375874622",
+  "agent-study/workflow.py": "7351c7f92a54d68cfcb13d56f4a15b5f13db4a5b638334a468b5d0a9e62db1f9",
+  "agent-study/holdout.json": "9382726011c4a27190cfd489ee79f3e3ec2af87b93fa003c0eabe772e9dfda9f",
+  "agent-study/PLAN.md": "810189b0be63bc15baf7965bfe82fe3346f0f7630b443f8e624f08b8b8163109",
+  "agent-study/design.py": "a65fc13756f72968a5905cd2285883ec19f2346248620b8a574a806e81f91ea9",
+  "benchmark/context.py": "5bfca5a7f5fc9477821c19d552cce823f7a4d2686abd80f1134eb803fa3de089",
+  "benchmark/run_local.py": "c8dffdb8266d2849cc35c0929ebe6b57af27e0be2a2dbb016405091436de4150",
+  "benchmark/protocol.json": "9f2299fb40c69d948058269a764254623e4ab8f7a8c32f26275b2ec819924707",
+  "benchmark/business-rules-v1.md": "400f93d4a46b1fef9236239588cb144752ca11303495504f8eb5a8ef96c853ef",
+  "benchmark/key.json": "1acd0b1c5cd70acb0b4a3ab7904a690abd56f4400841b968d64529663a9e71f2",
+  "benchmark/cases.json": "360468f9268f50631964d57ae407ad02043ca50a226d73b1b8b1cd65dc3e16f6",
+  "benchmark/score.py": "8e3be11aa4ec0579e954e2355c628ab02244fa2c4ddca2d0c7f3be99821df437",
+  "diagnostic/holdout.json": "f9dd4b116789a079e1bdc81e60a6bd658111087feec0e03f61c06bffa8f95d82",
+  "diagnostic/run.py": "c45de4092ce1a60e9e8de1fb7f705304201d21ed981b795f6d0889ede0615b0a"
+}
