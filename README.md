@@ -2,7 +2,7 @@
 
 [Português](README.pt-BR.md) · [Open the lab](https://mbpaschoal.github.io/ai-reliability-lab/v2/#en) · [Four experiments](benchmark/REPORT.md)
 
-[Hermes study](agent-study/REPORT.md) · How did skill loading, two-stage extraction and local checks affect the 12 new cases?
+[Hermes study](agent-study/REPORT.md) · How did Qwen, Granite and Phi handle 12 new cases when Hermes loaded the procedure as a reusable instruction set (a skill), split extraction into two steps or checked the results locally?
 
 [Three-family diagnostic](diagnostic/REPORT.md) · Earlier study of wording and output formats. The v2 demo replays the original Qwen study.
 

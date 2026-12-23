@@ -2,7 +2,7 @@
 
 [English](README.md) · [Abrir o laboratório](https://mbpaschoal.github.io/ai-reliability-lab/v2/) · [Estudo dos quatro experimentos](benchmark/REPORT.md)
 
-[Estudo com Hermes](agent-study/REPORT.md) · O que mudou nos 12 casos inéditos com a skill, a extração em etapas e a validação local?
+[Estudo com Hermes](agent-study/REPORT.md) · Como Qwen, Granite e Phi trataram 12 casos inéditos quando o Hermes carregou o procedimento como um conjunto reutilizável de instruções (uma skill), dividiu a tarefa em etapas ou verificou as respostas localmente?
 
 [Diagnóstico com três famílias](diagnostic/REPORT.md) · Estudo anterior de instruções e formatos. A demonstração v2 reproduz o estudo original com Qwen.
 

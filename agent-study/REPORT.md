@@ -4,7 +4,7 @@
 
 ## Português
 
-**Manter a revisão humana.** A skill ajudou em alguns pedidos e prejudicou outros. A verificação por regras reteve tantas respostas que quase toda a fila ainda exigiria conferência. Não encontramos um fluxo adequado à liberação automática.
+**Manter a revisão humana.** A configuração B, que combina o Hermes com a skill, melhorou alguns resultados e piorou outros. A verificação por regras reteve tantas respostas que quase toda a fila ainda exigiria conferência. Não encontramos um fluxo adequado à liberação automática.
 
 A primeira passagem pelos 12 pedidos fictícios inéditos (K) mede qualidade. Cada um exige acertar o tipo, a prioridade e a linha que a justifica. Comparamos Qwen3.5 4B, IBM Granite 3.3 2B Instruct e Microsoft Phi-4 Mini Instruct. Nas listas abaixo, os números seguem essa ordem.
 
@@ -19,9 +19,9 @@ A primeira passagem pelos 12 pedidos fictícios inéditos (K) mede qualidade. Ca
 
 ## English
 
-**Keep human review.** The skill helped some requests and hurt others. The rule-based check withheld so many outputs that nearly the entire queue still needed attention. No workflow qualified for automatic release.
+**Keep human review.** Configuration B, which combines Hermes with the skill, improved some results and worsened others. The rule-based check withheld so many outputs that nearly the entire queue still needed attention. No workflow qualified for automatic release.
 
-Quality uses the first pass over 12 new fictional requests (K). Each full match requires request type, priority and supporting line. Numbers below follow Qwen3.5 4B, IBM Granite 3.3 2B Instruct and Microsoft Phi-4 Mini Instruct, in that order.
+We measured accuracy on the first pass through 12 new fictional requests (K). Each full match requires request type, priority and supporting line. Numbers below follow Qwen3.5 4B, IBM Granite 3.3 2B Instruct and Microsoft Phi-4 Mini Instruct, in that order.
 
 1. **A · Direct Markdown.** Full matches were 2, 2 and 1. All three models detected all four urgent cases, but only 2, 3 and 0 of the four mandatory reviews.
 2. **B · Hermes skill.** Full matches were 3, 0 and 2. All three still detected urgency. None identified a mandatory review. Qwen gained two matches and lost one. The net gain of 8.3 percentage points has an illustrative 90% interval from −36.4 to +48.2 points. This sample establishes neither equivalence nor a general advantage.
@@ -34,7 +34,7 @@ Quality uses the first pass over 12 new fictional requests (K). Each full match 
 
 ## K · 12 casos inéditos / 12 fresh cases
 
-|Modelo / Model|Fluxo / Arm|Tipo / Type|Prioridade / Priority|Linha / Line|Trio / Joint|U|R|Erros aceitos¹ / Wrong outputs¹|Abstenções / Abstained|Estáveis / Stable|Mediana / Median ms|p95 ms|
+|Modelo / Model|Fluxo / Arm|Tipo / Type|Prioridade / Priority|Linha / Line|Trio / Joint|U|R|Respostas erradas¹ / Wrong outputs¹|Abstenções / Abstained|Estáveis / Stable|Mediana / Median ms|p95 ms|
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 |Qwen|A|10|8|7|2|4/4|2/4|10|0|8|442|446|
 |Qwen|B|11|5|9|3|4/4|0/4|9|0|8|520|758|
