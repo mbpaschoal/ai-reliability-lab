@@ -90,6 +90,8 @@ def measure(model,sock,e,arm,rep):
         raise ValueError('truncated')
     raw = reply['content']
     end = reply['stop_type']
+    if end not in ('limit','eos','word') or not 1 <= reply['tokens_predicted'] <= 32:
+        raise ValueError('incomplete generation')
     return dict(id=e['id'],arm=arm,rep=rep,seed=args['seed'],ms=round(elapsed,3),
                 out=decode(raw,arm) if end!='limit' else None,stop=end,
                 prompt=len(tokens),evaluated=reply['tokens_evaluated'],generated=reply['tokens_predicted'],
