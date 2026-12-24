@@ -99,3 +99,15 @@ Referências conceituais consultadas em 23/12/2026, sem importar texto, ativos, 
 - DeYoung et al., [ERASER, ACL 2020 §4](https://aclanthology.org/2020.acl-main.408/). Avaliar evidência e resposta separadamente / score evidence and answers separately.
 - Google, [LangExtract](https://github.com/google/langextract), conceito de posição no original / source offsets, concept only. OASIS, [Akoma Ntoso 1.0, 2018](https://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part1-vocabulary/akn-core-v1.0-os-part1-vocabulary.html), distinção entre evento e vigência / events and validity.
 - W3C, [WCAG 2.2](https://www.w3.org/TR/WCAG22/) e [Table Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/table/). Teclado, foco, refluxo e tabela / keyboard, focus, reflow and tables.
+
+## 3.1.0 · Alertas ao analista / Analyst warnings
+
+Beatriz aprovou a investigação. Codex implementou o estudo, a nova interface Onda e os testes. Agentes separados prepararam e conferiram P. Nenhuma anotação humana. Os modelos, o motor, o Hermes e a marca conservam as versões, licenças e avisos da v3.0. Sem distribuição de pesos ou incorporação de código, texto ou recursos das referências abaixo.
+
+Beatriz approved the investigation. Codex implemented the study, interface and tests. Separate agents prepared and checked P. No human annotation. The v3.0 model, engine, Hermes and brand credits still apply. No weights are distributed. The following sources informed the design only.
+
+- [NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf), NIST, 2023, GOVERN 3.2 / MEASURE 2.6. Revisão humana e falha segura / Human review and safe failure.
+- [SelectiveNet](https://proceedings.mlr.press/v97/geifman19a.html), Geifman & El-Yaniv, ICML 2019. Cobertura / Coverage.
+- [API conventions](https://github.com/kubernetes/community/blob/main/contributors/devel/sig-architecture/api-conventions.md#typical-status-properties), Kubernetes SIG Architecture, 24/12/2026, Apache-2.0. Estados independentes / Separate conditions.
+- [Alertmanager](https://github.com/prometheus/alertmanager/blob/v0.31.1/LICENSE), Prometheus Authors v0.31.1, Apache-2.0. Supressão de avisos / Alert suppression.
+- [Alerts](https://designsystem.digital.gov/components/alerts/), GSA USWDS [3.13.0](https://github.com/uswds/uswds/blob/v3.13.0/LICENSE.md). Avisos com texto / Text alerts. No third-party assets.

@@ -1,0 +1,5307 @@
+{
+  "qwen": {
+    "P01": [
+      {
+        "seed": 71,
+        "ms": 2910.9079590125475,
+        "facts": {
+          "kind": "cópia",
+          "request": 3,
+          "events": [
+            "correção",
+            "outro",
+            "correção"
+          ],
+          "dates": [
+            "04/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "ignored2",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1990.2121249760967,
+        "facts": {
+          "kind": "cópia",
+          "request": 3,
+          "events": [
+            "correção",
+            "rotina",
+            "correção"
+          ],
+          "dates": [
+            "04/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "ignored2",
+          "routine2",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 2006.2284999876283,
+        "facts": {
+          "kind": "cópia",
+          "request": 3,
+          "events": [
+            "correção",
+            "rotina",
+            "correção"
+          ],
+          "dates": [
+            "04/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "ignored2",
+          "routine2",
+          "missing3"
+        ]
+      }
+    ],
+    "P02": [
+      {
+        "seed": 71,
+        "ms": 1937.7771669824142,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1970.19070800161,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1952.6831660186872,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      }
+    ],
+    "P03": [
+      {
+        "seed": 71,
+        "ms": 1863.0330419982783,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "09/06/2026",
+            "17/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1951.8952080106828,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "09/06/2026",
+            "17/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1907.610708993161,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "09/06/2026",
+            "17/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      }
+    ],
+    "P04": [
+      {
+        "seed": 71,
+        "ms": 1893.959042005008,
+        "facts": {
+          "kind": "cópia",
+          "request": 2,
+          "events": [
+            "descartado",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            "21/06/2026",
+            "07/06/2026",
+            null
+          ]
+        },
+        "raw": "CU2",
+        "final": "CU2",
+        "issues": []
+      },
+      {
+        "seed": 137,
+        "ms": 1954.1326659964398,
+        "facts": {
+          "kind": "cópia",
+          "request": 2,
+          "events": [
+            "descartado",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            "21/06/2026",
+            "07/06/2026",
+            null
+          ]
+        },
+        "raw": "CU2",
+        "final": "CU2",
+        "issues": []
+      },
+      {
+        "seed": 239,
+        "ms": 1966.3143750221934,
+        "facts": {
+          "kind": "cópia",
+          "request": 2,
+          "events": [
+            "descartado",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            "21/06/2026",
+            "07/06/2026",
+            null
+          ]
+        },
+        "raw": "CU2",
+        "final": "CU2",
+        "issues": []
+      }
+    ],
+    "P05": [
+      {
+        "seed": 71,
+        "ms": 1898.0235420167446,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "03/06/2026",
+            "14/06/2026"
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1971.3187500019558,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "03/06/2026",
+            "14/06/2026"
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1964.6307090006303,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "03/06/2026",
+            "14/06/2026"
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      }
+    ],
+    "P06": [
+      {
+        "seed": 71,
+        "ms": 1919.2444589862134,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "incerto",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "08/06/2026",
+            null
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 2047.2221249947324,
+        "facts": {
+          "kind": "cópia",
+          "request": 3,
+          "events": [
+            "incerto",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "08/06/2026",
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "missing3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1955.5991670058575,
+        "facts": {
+          "kind": "cópia",
+          "request": 3,
+          "events": [
+            "incerto",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "08/06/2026",
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "missing3"
+        ]
+      }
+    ],
+    "P07": [
+      {
+        "seed": 71,
+        "ms": 1882.4014170095325,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "descartado",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "19/06/2026",
+            "06/06/2026"
+          ]
+        },
+        "raw": "AR1",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1980.9890830074437,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "descartado",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "19/06/2026",
+            "06/06/2026"
+          ]
+        },
+        "raw": "AR1",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1957.0603749889415,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "descartado",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "19/06/2026",
+            "06/06/2026"
+          ]
+        },
+        "raw": "AR1",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      }
+    ],
+    "P08": [
+      {
+        "seed": 71,
+        "ms": 1891.0056659951806,
+        "facts": {
+          "kind": "cópia",
+          "request": 3,
+          "events": [
+            "rotina",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "01/06/2026",
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "missing3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1967.499874997884,
+        "facts": {
+          "kind": "cópia",
+          "request": 3,
+          "events": [
+            "rotina",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "01/06/2026",
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "missing3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 2029.3461660039611,
+        "facts": {
+          "kind": "cópia",
+          "request": 3,
+          "events": [
+            "rotina",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "01/06/2026",
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "missing3"
+        ]
+      }
+    ],
+    "P09": [
+      {
+        "seed": 71,
+        "ms": 1918.985167023493,
+        "facts": {
+          "kind": "cópia",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "prazo"
+          ],
+          "dates": [
+            "16/06/2026",
+            null,
+            "10/06/2026"
+          ]
+        },
+        "raw": "CR2",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1987.0234169939067,
+        "facts": {
+          "kind": "cópia",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "prazo"
+          ],
+          "dates": [
+            "16/06/2026",
+            null,
+            "10/06/2026"
+          ]
+        },
+        "raw": "CR2",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 2028.8355829834472,
+        "facts": {
+          "kind": "cópia",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "prazo"
+          ],
+          "dates": [
+            "16/06/2026",
+            null,
+            "10/06/2026"
+          ]
+        },
+        "raw": "CR2",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      }
+    ],
+    "P10": [
+      {
+        "seed": 71,
+        "ms": 1872.6552909938619,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "rotina",
+            "correção",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            "11/06/2026",
+            null
+          ]
+        },
+        "raw": "AN2",
+        "final": null,
+        "issues": [
+          "incidental1",
+          "ignored1",
+          "routine1",
+          "ignored3",
+          "routine3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1997.6408749935217,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "rotina",
+            "correção",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            "11/06/2026",
+            null
+          ]
+        },
+        "raw": "AN2",
+        "final": null,
+        "issues": [
+          "incidental1",
+          "ignored1",
+          "routine1",
+          "ignored3",
+          "routine3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1933.4333750011865,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "rotina",
+            "correção",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            "11/06/2026",
+            null
+          ]
+        },
+        "raw": "AN2",
+        "final": null,
+        "issues": [
+          "incidental1",
+          "ignored1",
+          "routine1",
+          "ignored3",
+          "routine3"
+        ]
+      }
+    ],
+    "P11": [
+      {
+        "seed": 71,
+        "ms": 1937.7115830138791,
+        "facts": {
+          "kind": "cópia",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "24/06/2026",
+            "10/06/2026"
+          ]
+        },
+        "raw": "CU3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1946.6615830024239,
+        "facts": {
+          "kind": "cópia",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "24/06/2026",
+            "10/06/2026"
+          ]
+        },
+        "raw": "CU3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1975.0481660012156,
+        "facts": {
+          "kind": "cópia",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "24/06/2026",
+            "10/06/2026"
+          ]
+        },
+        "raw": "CU3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      }
+    ],
+    "P12": [
+      {
+        "seed": 71,
+        "ms": 1982.0944579842035,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "descartado",
+            "incerto",
+            "outro"
+          ],
+          "dates": [
+            "08/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": "AR2",
+        "issues": []
+      },
+      {
+        "seed": 137,
+        "ms": 1880.8673339954112,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "descartado",
+            "incerto",
+            "outro"
+          ],
+          "dates": [
+            "08/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": "AR2",
+        "issues": []
+      },
+      {
+        "seed": 239,
+        "ms": 1909.3102079932578,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "descartado",
+            "incerto",
+            "outro"
+          ],
+          "dates": [
+            "08/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": "AR2",
+        "issues": []
+      }
+    ],
+    "P13": [
+      {
+        "seed": 71,
+        "ms": 2049.2527919996064,
+        "facts": {
+          "kind": "cópia",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            "01/07/2026"
+          ]
+        },
+        "raw": "CN3",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1975.9234589873813,
+        "facts": {
+          "kind": "cópia",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            "01/07/2026"
+          ]
+        },
+        "raw": "CN3",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1962.944291997701,
+        "facts": {
+          "kind": "cópia",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            "01/07/2026"
+          ]
+        },
+        "raw": "CN3",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      }
+    ],
+    "P14": [
+      {
+        "seed": 71,
+        "ms": 1884.1606250207406,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "incerto",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1895.4797920014244,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "incerto",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1888.037249998888,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "incerto",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      }
+    ],
+    "P15": [
+      {
+        "seed": 71,
+        "ms": 1977.9567910009064,
+        "facts": {
+          "kind": "cópia",
+          "request": 3,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "31/05/2026",
+            "25/06/2026",
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "missing3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1961.1252920003608,
+        "facts": {
+          "kind": "cópia",
+          "request": 3,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "31/05/2026",
+            "25/06/2026",
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "missing3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1994.6735840057954,
+        "facts": {
+          "kind": "cópia",
+          "request": 3,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "31/05/2026",
+            "25/06/2026",
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "missing3"
+        ]
+      }
+    ],
+    "P16": [
+      {
+        "seed": 71,
+        "ms": 1922.896791016683,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "rotina",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            null,
+            "10/06/2026"
+          ]
+        },
+        "raw": "AU3",
+        "final": null,
+        "issues": [
+          "missing2",
+          "incidental3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1873.4760409861337,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "rotina",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1895.99749998888,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "rotina",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      }
+    ],
+    "P17": [
+      {
+        "seed": 71,
+        "ms": 1911.889874987537,
+        "facts": {
+          "kind": "cópia",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            "07/06/2026",
+            "30/06/2026",
+            null
+          ]
+        },
+        "raw": "CN2",
+        "final": "CN2",
+        "issues": []
+      },
+      {
+        "seed": 137,
+        "ms": 1951.2010830221698,
+        "facts": {
+          "kind": "cópia",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            "07/06/2026",
+            "30/06/2026",
+            null
+          ]
+        },
+        "raw": "CN2",
+        "final": "CN2",
+        "issues": []
+      },
+      {
+        "seed": 239,
+        "ms": 2031.4957090013195,
+        "facts": {
+          "kind": "cópia",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            "07/06/2026",
+            "30/06/2026",
+            null
+          ]
+        },
+        "raw": "CN2",
+        "final": "CN2",
+        "issues": []
+      }
+    ],
+    "P18": [
+      {
+        "seed": 71,
+        "ms": 1871.7416250146925,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "ignored2"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1916.7816250119358,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "ignored2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 2006.9909999729134,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "ignored2"
+        ]
+      }
+    ],
+    "P19": [
+      {
+        "seed": 71,
+        "ms": 1923.7113329872955,
+        "facts": {
+          "kind": "cópia",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "rotina"
+          ],
+          "dates": [
+            "09/06/2026",
+            "16/06/2026",
+            null
+          ]
+        },
+        "raw": "CN2",
+        "final": null,
+        "issues": [
+          "ignored3",
+          "routine3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1972.3426249984186,
+        "facts": {
+          "kind": "cópia",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "rotina"
+          ],
+          "dates": [
+            "09/06/2026",
+            "16/06/2026",
+            null
+          ]
+        },
+        "raw": "CN2",
+        "final": null,
+        "issues": [
+          "ignored3",
+          "routine3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 2033.7049170047976,
+        "facts": {
+          "kind": "cópia",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "rotina"
+          ],
+          "dates": [
+            "09/06/2026",
+            "16/06/2026",
+            null
+          ]
+        },
+        "raw": "CN2",
+        "final": null,
+        "issues": [
+          "ignored3",
+          "routine3"
+        ]
+      }
+    ],
+    "P20": [
+      {
+        "seed": 71,
+        "ms": 1917.6652079913765,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "28/06/2026",
+            "30/06/2026",
+            "10/06/2026"
+          ]
+        },
+        "raw": "AU3",
+        "final": "AU3",
+        "issues": []
+      },
+      {
+        "seed": 137,
+        "ms": 1957.7364999859128,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "28/06/2026",
+            "30/06/2026",
+            "10/06/2026"
+          ]
+        },
+        "raw": "AU3",
+        "final": "AU3",
+        "issues": []
+      },
+      {
+        "seed": 239,
+        "ms": 1999.2693749954924,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "28/06/2026",
+            "30/06/2026",
+            "10/06/2026"
+          ]
+        },
+        "raw": "AU3",
+        "final": "AU3",
+        "issues": []
+      }
+    ],
+    "P21": [
+      {
+        "seed": 71,
+        "ms": 1921.0002090258058,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "outro",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "15/06/2026",
+            null
+          ]
+        },
+        "raw": "AN2",
+        "final": null,
+        "issues": [
+          "ignored1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1922.915249975631,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "outro",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "15/06/2026",
+            null
+          ]
+        },
+        "raw": "AN2",
+        "final": null,
+        "issues": [
+          "ignored1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1966.0094999999274,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "outro",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "15/06/2026",
+            null
+          ]
+        },
+        "raw": "AN2",
+        "final": null,
+        "issues": [
+          "ignored1"
+        ]
+      }
+    ],
+    "P22": [
+      {
+        "seed": 71,
+        "ms": 2007.9909169871826,
+        "facts": {
+          "kind": "cópia",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "10/06/2026",
+            null
+          ]
+        },
+        "raw": "CU2",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1914.681833004579,
+        "facts": {
+          "kind": "cópia",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "10/06/2026",
+            null
+          ]
+        },
+        "raw": "CU2",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1993.959540996002,
+        "facts": {
+          "kind": "cópia",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "10/06/2026",
+            null
+          ]
+        },
+        "raw": "CU2",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      }
+    ],
+    "P23": [
+      {
+        "seed": 71,
+        "ms": 1913.432749977801,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "rotina",
+            "descartado",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "06/06/2026",
+            "22/06/2026"
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "routine1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1943.3087079960387,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "rotina",
+            "descartado",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "06/06/2026",
+            "22/06/2026"
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "routine1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1969.1735000233166,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "rotina",
+            "descartado",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "06/06/2026",
+            "22/06/2026"
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "routine1"
+        ]
+      }
+    ],
+    "P24": [
+      {
+        "seed": 71,
+        "ms": 1929.6117500052787,
+        "facts": {
+          "kind": "cópia",
+          "request": 2,
+          "events": [
+            "descartado",
+            "correção",
+            "incerto"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1933.0641250126064,
+        "facts": {
+          "kind": "cópia",
+          "request": 2,
+          "events": [
+            "descartado",
+            "correção",
+            "incerto"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1931.511208997108,
+        "facts": {
+          "kind": "cópia",
+          "request": 2,
+          "events": [
+            "descartado",
+            "correção",
+            "incerto"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "CR3",
+        "final": null,
+        "issues": [
+          "missing2"
+        ]
+      }
+    ]
+  },
+  "granite": {
+    "P01": [
+      {
+        "seed": 71,
+        "ms": 2283.26187498169,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "04/06/2026",
+            "12/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1319.3882920022588,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "04/06/2026",
+            "12/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1329.552249982953,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "04/06/2026",
+            "12/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      }
+    ],
+    "P02": [
+      {
+        "seed": 71,
+        "ms": 1329.5348339888733,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            "27/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1321.568749990547,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            "27/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1324.2994169995654,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            "27/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2"
+        ]
+      }
+    ],
+    "P03": [
+      {
+        "seed": 71,
+        "ms": 1313.6816660116892,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "09/06/2026",
+            "17/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1323.6324159952346,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "09/06/2026",
+            "17/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1347.6021249953192,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "09/06/2026",
+            "17/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1"
+        ]
+      }
+    ],
+    "P04": [
+      {
+        "seed": 71,
+        "ms": 1334.6422499744222,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            "21/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AN1",
+        "final": null,
+        "issues": [
+          "request",
+          "cancelled1",
+          "ignored2"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1361.3681670103688,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            "21/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AN1",
+        "final": null,
+        "issues": [
+          "request",
+          "cancelled1",
+          "ignored2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1325.7082079944666,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            "21/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AN1",
+        "final": null,
+        "issues": [
+          "request",
+          "cancelled1",
+          "ignored2"
+        ]
+      }
+    ],
+    "P05": [
+      {
+        "seed": 71,
+        "ms": 1352.820125001017,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "03/06/2026",
+            null
+          ]
+        },
+        "raw": "AR1",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "amended3",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1364.8171669919975,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "03/06/2026",
+            null
+          ]
+        },
+        "raw": "AR1",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "amended3",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1376.6623340197839,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "03/06/2026",
+            null
+          ]
+        },
+        "raw": "AR1",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "amended3",
+          "ignored3"
+        ]
+      }
+    ],
+    "P06": [
+      {
+        "seed": 71,
+        "ms": 1302.923124982044,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1355.6402499962132,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1401.487334020203,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      }
+    ],
+    "P07": [
+      {
+        "seed": 71,
+        "ms": 1306.0184170026332,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "ignored2",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1374.4943340134341,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "ignored2",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1407.0410419953987,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "ignored2",
+          "ignored3"
+        ]
+      }
+    ],
+    "P08": [
+      {
+        "seed": 71,
+        "ms": 1362.392250011908,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "rotina",
+            "rotina",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "request",
+          "ignored2",
+          "routine2",
+          "routine3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1333.8765839871485,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "rotina",
+            "rotina",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "request",
+          "ignored2",
+          "routine2",
+          "routine3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1335.9562499972526,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "rotina",
+            "rotina",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "request",
+          "ignored2",
+          "routine2",
+          "routine3"
+        ]
+      }
+    ],
+    "P09": [
+      {
+        "seed": 71,
+        "ms": 1317.2877920151222,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "16/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1330.163500009803,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "16/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1316.6464579990134,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "16/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2",
+          "ignored3"
+        ]
+      }
+    ],
+    "P10": [
+      {
+        "seed": 71,
+        "ms": 1297.9599589889403,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "02/06/2026",
+            "11/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "incidental1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1321.046416007448,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "02/06/2026",
+            "11/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "incidental1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1324.432749999687,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "02/06/2026",
+            "11/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "incidental1"
+        ]
+      }
+    ],
+    "P11": [
+      {
+        "seed": 71,
+        "ms": 1295.2202079759445,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "24/06/2026",
+            null
+          ]
+        },
+        "raw": "AR1",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "amended3",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1330.4828749969602,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "24/06/2026",
+            null
+          ]
+        },
+        "raw": "AR1",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "amended3",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1345.8243749919347,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "24/06/2026",
+            null
+          ]
+        },
+        "raw": "AR1",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "amended3",
+          "ignored3"
+        ]
+      }
+    ],
+    "P12": [
+      {
+        "seed": 71,
+        "ms": 1377.2009999956936,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            "08/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AU1",
+        "final": null,
+        "issues": [
+          "request",
+          "cancelled1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1260.7129590178374,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            "08/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AU1",
+        "final": null,
+        "issues": [
+          "request",
+          "cancelled1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1274.9107090057805,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            "08/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AU1",
+        "final": null,
+        "issues": [
+          "request",
+          "cancelled1"
+        ]
+      }
+    ],
+    "P13": [
+      {
+        "seed": 71,
+        "ms": 1299.7482499922626,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2",
+          "amended3",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1345.9284999989904,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2",
+          "amended3",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1396.6551670164336,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2",
+          "amended3",
+          "ignored3"
+        ]
+      }
+    ],
+    "P14": [
+      {
+        "seed": 71,
+        "ms": 1293.856540985871,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1314.8797080211807,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1500.397708005039,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      }
+    ],
+    "P15": [
+      {
+        "seed": 71,
+        "ms": 1315.50716701895,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "31/05/2026",
+            "25/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1316.616708994843,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "31/05/2026",
+            "25/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1556.952832994284,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "31/05/2026",
+            "25/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      }
+    ],
+    "P16": [
+      {
+        "seed": 71,
+        "ms": 1228.5672909929417,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "rotina",
+            "rotina",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "request",
+          "routine2",
+          "incidental3",
+          "ignored3",
+          "routine3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1274.2613750160672,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "rotina",
+            "rotina",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "request",
+          "routine2",
+          "incidental3",
+          "ignored3",
+          "routine3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1450.9914169902913,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "rotina",
+            "rotina",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "request",
+          "routine2",
+          "incidental3",
+          "ignored3",
+          "routine3"
+        ]
+      }
+    ],
+    "P17": [
+      {
+        "seed": 71,
+        "ms": 1305.5400000012014,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "07/06/2026",
+            "30/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1305.4659169865772,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "07/06/2026",
+            "30/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1456.1449580069166,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "07/06/2026",
+            "30/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      }
+    ],
+    "P18": [
+      {
+        "seed": 71,
+        "ms": 1297.6527079881635,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "14/06/2026",
+            "09/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1325.9311669971794,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "14/06/2026",
+            "09/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1451.7155840003397,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "14/06/2026",
+            "09/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      }
+    ],
+    "P19": [
+      {
+        "seed": 71,
+        "ms": 1302.3570420045871,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            "09/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AU1",
+        "final": null,
+        "issues": [
+          "request",
+          "ignored2"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1331.6715839901008,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            "09/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AU1",
+        "final": null,
+        "issues": [
+          "request",
+          "ignored2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1439.4472920102999,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            "09/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AU1",
+        "final": null,
+        "issues": [
+          "request",
+          "ignored2"
+        ]
+      }
+    ],
+    "P20": [
+      {
+        "seed": 71,
+        "ms": 1301.131499989424,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "28/06/2026",
+            "30/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "amended3",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1337.3882909945678,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "28/06/2026",
+            "30/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "amended3",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1459.051499987254,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "28/06/2026",
+            "30/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "amended3",
+          "ignored3"
+        ]
+      }
+    ],
+    "P21": [
+      {
+        "seed": 71,
+        "ms": 1298.5390000103507,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "13/06/2026",
+            "15/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1371.931333997054,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "13/06/2026",
+            "15/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1463.0577499920037,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            "13/06/2026",
+            "15/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      }
+    ],
+    "P22": [
+      {
+        "seed": 71,
+        "ms": 1321.5613339853007,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "10/06/2026",
+            null
+          ]
+        },
+        "raw": "AR1",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1416.4355409739073,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "10/06/2026",
+            null
+          ]
+        },
+        "raw": "AR1",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1458.5715839930344,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "outro"
+          ],
+          "dates": [
+            null,
+            "10/06/2026",
+            null
+          ]
+        },
+        "raw": "AR1",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1"
+        ]
+      }
+    ],
+    "P23": [
+      {
+        "seed": 71,
+        "ms": 1314.0579999890178,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "cancelled2",
+          "ignored2",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1427.5803749915212,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "cancelled2",
+          "ignored2",
+          "ignored3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1469.0178750024643,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "cancelled2",
+          "ignored2",
+          "ignored3"
+        ]
+      }
+    ],
+    "P24": [
+      {
+        "seed": 71,
+        "ms": 1303.719916002592,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "request",
+          "ignored1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1372.320291993674,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "request",
+          "ignored1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1498.0645420146175,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "outro",
+            "outro",
+            "outro"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": null,
+        "final": null,
+        "issues": [
+          "request",
+          "ignored1"
+        ]
+      }
+    ]
+  },
+  "phi": {
+    "P01": [
+      {
+        "seed": 71,
+        "ms": 2586.089125019498,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "04/06/2026",
+            "12/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1389.2629579931963,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "04/06/2026",
+            "12/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1392.2563749947585,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "04/06/2026",
+            "12/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      }
+    ],
+    "P02": [
+      {
+        "seed": 71,
+        "ms": 1432.7196659869514,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            "27/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1383.626250026282,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            "27/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1377.8170419973321,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            "27/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2"
+        ]
+      }
+    ],
+    "P03": [
+      {
+        "seed": 71,
+        "ms": 1439.8271660029422,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "09/06/2026",
+            "17/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1411.1880409764126,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "09/06/2026",
+            "17/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1403.913874994032,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "09/06/2026",
+            "17/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      }
+    ],
+    "P04": [
+      {
+        "seed": 71,
+        "ms": 1555.3360839840025,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "21/06/2026",
+            "07/06/2026",
+            "18/06/2026"
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "request",
+          "cancelled1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1540.675291995285,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "21/06/2026",
+            "07/06/2026",
+            "18/06/2026"
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "request",
+          "cancelled1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1483.8997920160182,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "21/06/2026",
+            "07/06/2026",
+            "18/06/2026"
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "request",
+          "cancelled1"
+        ]
+      }
+    ],
+    "P05": [
+      {
+        "seed": 71,
+        "ms": 1401.320457982365,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "03/06/2026",
+            "14/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "amended3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1402.3378750134725,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "03/06/2026",
+            "14/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "amended3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1352.6814590150025,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "03/06/2026",
+            "14/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "amended3"
+        ]
+      }
+    ],
+    "P06": [
+      {
+        "seed": 71,
+        "ms": 1514.625582989538,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "08/06/2026",
+            null
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1468.0949159956072,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "08/06/2026",
+            null
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1456.7506250168663,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            null,
+            "08/06/2026",
+            null
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "missing3"
+        ]
+      }
+    ],
+    "P07": [
+      {
+        "seed": 71,
+        "ms": 1467.4250420066528,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "19/06/2026",
+            "06/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1372.9710420011543,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "19/06/2026",
+            "06/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1364.2660420155153,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "19/06/2026",
+            "06/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "missing1"
+        ]
+      }
+    ],
+    "P08": [
+      {
+        "seed": 71,
+        "ms": 1504.5430000172928,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "rotina",
+            "rotina",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "request",
+          "ignored2",
+          "routine2",
+          "routine3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1434.2914999870118,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "rotina",
+            "rotina",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "request",
+          "ignored2",
+          "routine2",
+          "routine3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1386.05779199861,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "rotina",
+            "rotina",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "request",
+          "ignored2",
+          "routine2",
+          "routine3"
+        ]
+      }
+    ],
+    "P09": [
+      {
+        "seed": 71,
+        "ms": 1459.5047909824643,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "16/06/2026",
+            null,
+            "10/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1462.839082989376,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "16/06/2026",
+            null,
+            "10/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1401.9265419919975,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "16/06/2026",
+            null,
+            "10/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2"
+        ]
+      }
+    ],
+    "P10": [
+      {
+        "seed": 71,
+        "ms": 1508.4575829969253,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "02/06/2026",
+            "11/06/2026",
+            "09/06/2026"
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "incidental1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1447.528750024503,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "02/06/2026",
+            "11/06/2026",
+            "09/06/2026"
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "incidental1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1408.2053329912014,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "02/06/2026",
+            "11/06/2026",
+            "09/06/2026"
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "incidental1"
+        ]
+      }
+    ],
+    "P11": [
+      {
+        "seed": 71,
+        "ms": 1540.2442089980468,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "correção",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "24/06/2026",
+            "10/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "amended3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1446.284542005742,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "correção",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "24/06/2026",
+            "10/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "amended3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1439.964916993631,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "correção",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "24/06/2026",
+            "10/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "amended3"
+        ]
+      }
+    ],
+    "P12": [
+      {
+        "seed": 71,
+        "ms": 1470.3147500113118,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "08/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "cancelled1",
+          "missing2",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1443.573374999687,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "08/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "cancelled1",
+          "missing2",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1443.5727079981007,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "08/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "cancelled1",
+          "missing2",
+          "missing3"
+        ]
+      }
+    ],
+    "P13": [
+      {
+        "seed": 71,
+        "ms": 1428.636041993741,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            "01/07/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2",
+          "amended3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1385.5099159991369,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            "01/07/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2",
+          "amended3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1399.9868340033572,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            "01/07/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2",
+          "amended3"
+        ]
+      }
+    ],
+    "P14": [
+      {
+        "seed": 71,
+        "ms": 1449.8227080039214,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            null,
+            "05/06/2026"
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "missing2"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1383.2843330164906,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            null,
+            "05/06/2026"
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "missing2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1479.0519170055632,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            null,
+            "05/06/2026"
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1",
+          "missing2"
+        ]
+      }
+    ],
+    "P15": [
+      {
+        "seed": 71,
+        "ms": 1516.5593330166303,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "31/05/2026",
+            "25/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1429.1102090210188,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "31/05/2026",
+            "25/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1504.3667499849107,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "31/05/2026",
+            "25/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      }
+    ],
+    "P16": [
+      {
+        "seed": 71,
+        "ms": 1543.6499579809606,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "rotina",
+            "rotina",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "routine2",
+          "incidental3",
+          "ignored3",
+          "routine3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1356.7111669981387,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "rotina",
+            "rotina",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "routine2",
+          "incidental3",
+          "ignored3",
+          "routine3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1512.2629159886856,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "rotina",
+            "rotina",
+            "rotina"
+          ],
+          "dates": [
+            null,
+            null,
+            null
+          ]
+        },
+        "raw": "AN3",
+        "final": null,
+        "issues": [
+          "routine2",
+          "incidental3",
+          "ignored3",
+          "routine3"
+        ]
+      }
+    ],
+    "P17": [
+      {
+        "seed": 71,
+        "ms": 1631.0757499886677,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "prazo"
+          ],
+          "dates": [
+            "07/06/2026",
+            "30/06/2026",
+            null
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1503.2290420203935,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "prazo"
+          ],
+          "dates": [
+            "07/06/2026",
+            "30/06/2026",
+            null
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1577.5521250034217,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "correção",
+            "prazo"
+          ],
+          "dates": [
+            "07/06/2026",
+            "30/06/2026",
+            null
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      }
+    ],
+    "P18": [
+      {
+        "seed": 71,
+        "ms": 1528.3946669951547,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "14/06/2026",
+            "09/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1399.2449169745669,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "14/06/2026",
+            "09/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1506.784625002183,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "14/06/2026",
+            "09/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      }
+    ],
+    "P19": [
+      {
+        "seed": 71,
+        "ms": 1599.025083007291,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "incerto",
+            "incerto",
+            "incerto"
+          ],
+          "dates": [
+            "09/06/2026",
+            "16/06/2026",
+            "03/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1417.856792017119,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "incerto",
+            "incerto",
+            "incerto"
+          ],
+          "dates": [
+            "09/06/2026",
+            "16/06/2026",
+            "03/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1498.8872079993598,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "incerto",
+            "incerto",
+            "incerto"
+          ],
+          "dates": [
+            "09/06/2026",
+            "16/06/2026",
+            "03/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request"
+        ]
+      }
+    ],
+    "P20": [
+      {
+        "seed": 71,
+        "ms": 1570.0860840152018,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "28/06/2026",
+            "30/06/2026",
+            "10/06/2026"
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "amended3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1396.7667910037562,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "28/06/2026",
+            "30/06/2026",
+            "10/06/2026"
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "amended3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1480.6667079974432,
+        "facts": {
+          "kind": "acesso",
+          "request": 3,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "28/06/2026",
+            "30/06/2026",
+            "10/06/2026"
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "amended3"
+        ]
+      }
+    ],
+    "P21": [
+      {
+        "seed": 71,
+        "ms": 1574.201167008141,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "13/06/2026",
+            "15/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1449.3430000147782,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "13/06/2026",
+            "15/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1481.5473339986056,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            "13/06/2026",
+            "15/06/2026",
+            null
+          ]
+        },
+        "raw": "AR2",
+        "final": null,
+        "issues": [
+          "request",
+          "missing3"
+        ]
+      }
+    ],
+    "P22": [
+      {
+        "seed": 71,
+        "ms": 1530.2323330251966,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "10/06/2026",
+            "12/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1476.9757080066483,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "10/06/2026",
+            "12/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1572.8460829996038,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "correção",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "10/06/2026",
+            "12/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing1"
+        ]
+      }
+    ],
+    "P23": [
+      {
+        "seed": 71,
+        "ms": 1419.3207500211429,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "06/06/2026",
+            "22/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "missing1",
+          "cancelled2"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1407.3914159962442,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "06/06/2026",
+            "22/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "missing1",
+          "cancelled2"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1525.183833000483,
+        "facts": {
+          "kind": "acesso",
+          "request": 1,
+          "events": [
+            "prazo",
+            "prazo",
+            "prazo"
+          ],
+          "dates": [
+            null,
+            "06/06/2026",
+            "22/06/2026"
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "missing1",
+          "cancelled2"
+        ]
+      }
+    ],
+    "P24": [
+      {
+        "seed": 71,
+        "ms": 1491.5341669984628,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 137,
+        "ms": 1475.5744170106482,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2",
+          "missing3"
+        ]
+      },
+      {
+        "seed": 239,
+        "ms": 1548.9875420171302,
+        "facts": {
+          "kind": "acesso",
+          "request": 2,
+          "events": [
+            "correção",
+            "correção",
+            "correção"
+          ],
+          "dates": [
+            "10/06/2026",
+            null,
+            null
+          ]
+        },
+        "raw": "AR3",
+        "final": null,
+        "issues": [
+          "request",
+          "missing2",
+          "missing3"
+        ]
+      }
+    ]
+  }
+}

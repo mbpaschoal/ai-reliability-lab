@@ -1,5 +1,13 @@
 # Alterações · Changelog
 
+## 3.1.0
+
+[PT](https://mbpaschoal.github.io/ai-reliability-lab/v3-1/) · [EN](https://mbpaschoal.github.io/ai-reliability-lab/v3-1/#en) · [ALERT01](alert-study/REPORT.md)
+
+Separação de alertas e propostas, comparação pareada em P, regressões M/N e recuperação com conferência dos recibos. Revisão humana integral.
+
+Separate alerts and proposals, paired testing on P, M/N regression replay and receipt checks during recovery. Every case requires human review.
+
 ## 3.0.0
 
 - [Demonstração PT/EN](https://mbpaschoal.github.io/ai-reliability-lab/v3/) com os estudos históricos, inspeção do original, fila e decisão simuladas. [Teste por IDs](id-study/REPORT.md) em 24 casos novos e 24 conhecidos, separados. Automação bloqueada. A versão 2 permanece disponível.

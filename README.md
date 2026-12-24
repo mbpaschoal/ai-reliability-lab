@@ -1,5 +1,17 @@
 # AI Reliability Lab
 
+[Open v3.1](https://mbpaschoal.github.io/ai-reliability-lab/v3-1/#en) · [Português](README.pt-BR.md) · [Results and limits](alert-study/REPORT.md)
+
+**If the model gets one detail wrong, does the deadline warning still reach the analyst?** Compare two checks on the same model output. In N04, look at line 3. Version 3.0 withheld the entire proposal. Version 3.1 shows the warning and leaves the decision to a person.
+
+Select a model and inspect 24 previously unseen synthetic requests in P. M and N are known regression sets. The browser replays local measurements and simulates a queue. It runs no inference. Switching remains blocked.
+
+[Silent walkthrough in Portuguese](media/v3-1/demo.webm) · [Method](alert-study/PROTOCOL.md) · [Credits](CREDITS.md)
+
+![The alert and the review decision](media/v3-1/review-en.png)
+
+## v3.0 archive
+
 [Português](README.pt-BR.md) · [Open the lab](https://mbpaschoal.github.io/ai-reliability-lab/v3/#en) · [Four experiments](benchmark/REPORT.md)
 
 **Could switching models hide an overdue request?** Product and risk teams can compare the same queue before and after a change. In v3, the model identifies the request and interprets numbered passages. Python retrieves the original dates and applies the [policy](id-study/business-rules-v1.1.md). Hermes coordinates local calls. An analyst retains the decision.

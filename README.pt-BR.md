@@ -1,5 +1,17 @@
 # AI Reliability Lab
 
+[Português · Abrir a v3.1](https://mbpaschoal.github.io/ai-reliability-lab/v3-1/) · [English](README.md) · [Resultados e limites](alert-study/REPORT.md)
+
+**Se a IA erra um detalhe, o alerta de prazo ainda chega ao analista?** Compare os dois verificadores com a mesma resposta da IA. No exemplo N04, confira a linha 3. A v3.0 reteve a proposta inteira. A v3.1 mostra o aviso e mantém a decisão com uma pessoa.
+
+Escolha um dos três modelos e examine os 24 pedidos fictícios da amostra P. M e N são exemplos já conhecidos. O navegador reproduz medições locais e simula a fila, sem chamar modelos. A troca continua bloqueada.
+
+[Percurso sem áudio](media/v3-1/demo.webm) · [Método](alert-study/PROTOCOL.md) · [Créditos](CREDITS.md)
+
+![O alerta e a decisão de revisão](media/v3-1/review.png)
+
+## Arquivo da v3.0
+
 [English](README.md) · [Abrir o laboratório](https://mbpaschoal.github.io/ai-reliability-lab/v3/) · [Estudo dos quatro experimentos](benchmark/REPORT.md)
 
 **Uma troca de modelo pode esconder um prazo vencido?** Produto e Risco podem comparar a mesma fila antes e depois da mudança. Na v3, a IA identifica o pedido e interpreta trechos numerados. O Python recupera as datas originais e aplica a [política](id-study/business-rules-v1.1.md). O Hermes coordena as chamadas locais. A decisão continua com o analista.

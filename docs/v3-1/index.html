@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>AI Reliability Lab · 3.1</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="lab.css">
+<script defer src="data.js"></script>
+<script defer src="lab.js"></script>
+</head>
+<body>
+<a class="skip" id="skip" href="#main">Pular para o conteúdo</a>
+<header class="shell top">
+<a class="brand" href="#home"><img src="mark.svg" width="48" height="36" alt=""><span>AI Reliability Lab</span></a>
+<nav aria-label="Navegação"><a id="home-link" href="#home"></a><a id="archive" href="../v3/"></a><button id="language" type="button"></button></nav>
+</header>
+<main id="main" class="shell" tabindex="-1">
+<section id="home" aria-labelledby="headline" class="hero">
+<div>
+<p class="eyebrow">AI Reliability Lab / v3.1</p>
+<h1 id="headline"></h1>
+<p class="lede" id="intro"></p>
+<p id="purpose"></p>
+<button type="button" class="primary" id="compare"></button>
+<p class="meta" id="scope"></p>
+</div>
+<div class="preview">
+<div class="paths" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b></div>
+<p class="eyebrow" id="example"></p>
+<h2 id="example-title"></h2>
+<div class="snapshot"><strong>v3.0</strong><span id="example-before"></span></div>
+<div class="snapshot"><strong>v3.1</strong><span id="example-after"></span></div>
+</div>
+</section>
+<p id="loading" role="status">Carregando as evidências locais… <span lang="en">Loading local evidence…</span></p>
+<noscript><p>Ative o JavaScript para comparar casos. <span lang="en">Enable JavaScript to compare cases.</span></p></noscript>
+<section id="workbench" aria-labelledby="bench-title" hidden>
+<div class="heading"><div><h2 tabindex="-1" id="bench-title"></h2><p id="bench-note"></p></div><button id="critical" type="button"></button></div>
+<div class="filters">
+<label><span data-copy="sample"></span><select id="sample"><option value="P"></option><option value="M"></option><option value="N"></option></select></label>
+<label><span data-copy="model"></span><select id="model"><option value="qwen">Qwen</option><option value="granite">Granite</option><option value="phi">Phi</option></select></label>
+<label><span data-copy="request"></span><select id="request"></select></label>
+</div>
+<p id="sample-note"></p>
+<div class="workspace">
+<section class="evidence" id="record" aria-labelledby="source-title">
+<h3 id="source-title" data-copy="source"></h3>
+<p data-copy="source-note"></p>
+<p id="request-source"></p>
+<ol class="lines" id="lines" lang="pt-BR"></ol>
+<dl class="pair" id="comparison">
+<div><dt data-copy="raw"></dt><dd id="raw"></dd></div>
+<div><dt data-copy="gold"></dt><dd id="gold"></dd></div>
+<div><dt data-copy="prior"></dt><dd id="before"></dd></div>
+<div><dt data-copy="proposal"></dt><dd id="after"></dd></div>
+<div class="current"><dt data-copy="alert"></dt><dd id="alert"></dd></div>
+<div><dt data-copy="reason"></dt><dd id="reason"></dd></div>
+<div><dt data-copy="issues"></dt><dd id="issues"></dd></div>
+</dl>
+</section>
+<section class="decision" aria-labelledby="decision-title">
+<h3 id="decision-title" data-copy="simulation"></h3>
+<p data-copy="veto"></p>
+<label><span data-copy="role"></span><select id="role"><option value="analyst"></option><option value="approver"></option></select></label>
+<p id="status" role="status"></p>
+<div class="actions"><button id="pause" type="button"></button><button id="resume" type="button"></button></div>
+<label><span data-copy="decision"></span><select id="decision"><option value="correct"></option><option value="hold"></option><option value="expand" disabled></option></select></label>
+<button id="decide" type="button"></button>
+<div class="actions"><button id="export" type="button"></button><button id="reset" type="button"></button></div>
+</section>
+</div>
+<section class="panel" aria-labelledby="metrics-title">
+<h3 id="metrics-title" data-copy="metrics"></h3>
+<p id="metrics-note"></p>
+<div id="metrics"></div>
+</section>
+<section class="panel" aria-labelledby="economy-title">
+<h3 id="economy-title" data-copy="economy"></h3>
+<p data-copy="economy-note"></p>
+<div class="filters">
+<label><span data-copy="monthly"></span><input id="volume" type="number" min="0" max="1000000" step="1" value="100"></label>
+<label><span data-copy="minutes"></span><input id="minutes" type="number" min="0" max="1440" step="1" value="5"></label>
+<label><span data-copy="rate"></span><input id="rate" type="number" min="0" max="100000" step="0.01" value="60"></label>
+</div>
+<output id="estimate" for="volume minutes rate"></output>
+</section>
+</section>
+</main>
+<footer class="shell"><div class="stripe"></div><span>Maria Beatriz Paschoal</span><span id="footer-note"></span><a href="https://github.com/mbpaschoal/ai-reliability-lab" id="code"></a></footer>
+</body>
+</html>
