@@ -21,7 +21,7 @@ button:disabled {opacity:.62;cursor:default}
 .hero {display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(1.75rem,6vw,6rem);align-items:center;padding-block:clamp(2.8rem,7vw,7rem)}
 h1,h2,h3 {margin:0;font-family:var(--title);letter-spacing:-.035em;line-height:1.03}
 h1 {font-size:clamp(2.6rem,6vw,5.8rem);max-width:13ch}
-h1::after {content:"?";color:var(--pink)}
+h1 span {color:var(--pink)}
 h2 {font-size:clamp(1.9rem,3vw,3.4rem)}
 h3 {font-size:1.65rem}
 .lede {font-size:clamp(1.12rem,2vw,1.38rem);max-width:44ch}

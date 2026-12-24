@@ -7,7 +7,7 @@ const copy = {
  language: ["English", "Português"],
  headline: ["O novo verificador recupera alertas importantes", "Does the new verifier recover critical warnings"],
  intro: ["Compare dois verificadores sobre a mesma resposta de IA antes de aprovar uma mudança.", "Compare two verifiers on the same AI response before approving a change."],
- purpose: ["Produto e Risco precisam saber se a troca merece um piloto. Um aviso de prazo perdido pode atrasar um atendimento. Separar aviso e proposta ajuda o analista a priorizar a conferência sem liberar uma decisão incompleta.", "Product and Risk teams use the comparison to decide if the change deserves a pilot. A missed deadline warning can delay service. Separating the warning from the proposal helps analysts prioritize review while keeping an incomplete proposal on hold."],
+ purpose: ["Produto e Risco precisam saber se a troca merece um piloto. Se o analista não receber o aviso, o atendimento pode atrasar. Separar aviso e proposta ajuda o analista a priorizar a conferência sem liberar uma decisão incompleta.", "Product and Risk teams use the comparison to decide if the change deserves a pilot. If the analyst misses the warning, the response may be late. Separating the warning from the proposal helps analysts prioritize review while keeping an incomplete proposal on hold."],
  compare: ["Comparar avisos", "Compare warnings"],
  scope: ["Pedidos fictícios. Respostas medidas com modelos locais. Simulação sem inferência no navegador e sem serviços pagos.", "Fictional requests. Responses measured on local models. Browser replay runs without inference or paid services."],
  example: ["Regressão conhecida · N04", "Known regression · N04"],
@@ -21,11 +21,11 @@ const copy = {
  model: ["Modelo local", "Local model"],
  request: ["Caso", "Case"],
  source: ["Pedido e evidência", "Request and evidence"],
- "source-note": ["Linhas originais em português. A linha destacada sustenta o aviso v3.1 quando ele existe.", "Original lines in Portuguese. The highlighted line supports the v3.1 warning when present."],
+ "source-note": ["Linhas originais em português. O destaque indica a linha escolhida pela v3.1. Confira se ela justifica o aviso.", "Original lines in Portuguese. The highlight shows the line selected by v3.1. Check whether it supports the warning."],
  raw: ["Proposta a partir da resposta da IA", "Proposal derived from the AI response"],
  gold: ["Gabarito independente", "Independent reference"],
  prior: ["v3.0 · Proposta e aviso juntos", "v3.0 · Combined proposal and warning"],
- proposal: ["v3.1 · Proposta verificada", "v3.1 · Verified proposal"],
+ proposal: ["v3.1 · Proposta após conferência", "v3.1 · Proposal after checks"],
  alert: ["v3.1 · Aviso separado", "v3.1 · Separate warning"],
  reason: ["Regra e motivo · política 1.1", "Rule and reason · policy 1.1"],
  issues: ["Inconsistências do verificador", "Verifier discrepancies"],
@@ -121,6 +121,7 @@ function translate() {
  document.querySelector("nav").setAttribute("aria-label",tr("Navegação","Navigation"));
  for (const node of document.querySelectorAll("a[id], button[id], p[id], h1[id], h2[id], span[id]")) {
   if (copy[node.id]) node.textContent = local(copy[node.id]);
+  if (node.id === "headline") { const mark = document.createElement("span"); mark.textContent = "?"; node.append(mark); }
  }
  for (const node of document.querySelectorAll("[data-copy]")) node.textContent = local(copy[node.dataset.copy]);
  $("archive").href = "../v3/" + (english() ? "#en" : "");
@@ -168,6 +169,9 @@ function renderRecord(item) {
  $("before").textContent = item.before ? meaning(item.before) : tr("Proposta e aviso retidos","Proposal and warning held");
  $("after").textContent = item.after ? meaning(item.after) : tr("Proposta retida","Proposal held");
  $("alert").textContent = meaning(item.alert);
+ if (item.alert && item.alert !== item.gold.slice(1)) {
+  $("alert").textContent += tr(" · Aviso ou linha diverge do gabarito", " · Warning or line differs from the reference");
+ }
  $("reason").textContent = local(reasons[item.why] ?? [none(),none()]);
  $("issues").textContent = item.issues.map(describeFault).join(" / ") || none();
 }
