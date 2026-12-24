@@ -1,0 +1,530 @@
+[
+  {
+    "id": "P01",
+    "lines": [
+      "O desenho do duto recebeu carimbo em 04/06/2026.",
+      "A expedição tem até 12/06/2026 para atender.",
+      "Envie uma cópia do desenho de ventilação do túnel."
+    ],
+    "kind": "cópia",
+    "request": 3,
+    "gold": "CN2",
+    "events": [
+      "outro",
+      "prazo",
+      "outro"
+    ],
+    "dates": [
+      "04/06/2026",
+      "12/06/2026",
+      null
+    ],
+    "group": "incidental"
+  },
+  {
+    "id": "P02",
+    "lines": [
+      "A liberação precisa ocorrer até 10/06/2026.",
+      "Preciso de acesso ao roteiro das sondas de maré.",
+      "A revisão gráfica do roteiro está prevista para 27/06/2026."
+    ],
+    "kind": "acesso",
+    "request": 2,
+    "gold": "AU1",
+    "events": [
+      "prazo",
+      "outro",
+      "outro"
+    ],
+    "dates": [
+      "10/06/2026",
+      null,
+      "27/06/2026"
+    ],
+    "group": "limite"
+  },
+  {
+    "id": "P03",
+    "lines": [
+      "Requeiro acesso à tabela de encaixe dos paletes.",
+      "O setor de carga mantém prazo vigente até 09/06/2026.",
+      "O setor de descarga também declara válido o vencimento de 17/06/2026."
+    ],
+    "kind": "acesso",
+    "request": 1,
+    "gold": "AR3",
+    "events": [
+      "outro",
+      "prazo",
+      "prazo"
+    ],
+    "dates": [
+      null,
+      "09/06/2026",
+      "17/06/2026"
+    ],
+    "group": "conflito"
+  },
+  {
+    "id": "P04",
+    "lines": [
+      "Foi anulado o vencimento de 21/06/2026.",
+      "Solicito uma cópia da carta de profundidade até 07/06/2026.",
+      "A numeração das boias será revista em 18/06/2026."
+    ],
+    "kind": "cópia",
+    "request": 2,
+    "gold": "CU2",
+    "events": [
+      "descartado",
+      "prazo",
+      "outro"
+    ],
+    "dates": [
+      "21/06/2026",
+      "07/06/2026",
+      "18/06/2026"
+    ],
+    "group": "cancelado"
+  },
+  {
+    "id": "P05",
+    "lines": [
+      "Quero acesso à escala de limpeza dos silos.",
+      "O prazo inicial para liberação era 03/06/2026.",
+      "A gerência prorrogou esse prazo para 14/06/2026."
+    ],
+    "kind": "acesso",
+    "request": 1,
+    "gold": "AN3",
+    "events": [
+      "outro",
+      "prazo",
+      "correção"
+    ],
+    "dates": [
+      null,
+      "03/06/2026",
+      "14/06/2026"
+    ],
+    "group": "prorrogado"
+  },
+  {
+    "id": "P06",
+    "lines": [
+      "A data de vencimento ficou ilegível na digitalização e precisa de revisão.",
+      "A digitalização ocorreu em 08/06/2026.",
+      "Preciso de uma cópia da vistoria dos extintores da galeria."
+    ],
+    "kind": "cópia",
+    "request": 3,
+    "gold": "CR1",
+    "events": [
+      "incerto",
+      "outro",
+      "outro"
+    ],
+    "dates": [
+      null,
+      "08/06/2026",
+      null
+    ],
+    "group": "lacuna"
+  },
+  {
+    "id": "P07",
+    "lines": [
+      "Peço acesso à ficha de pressão dos filtros de areia.",
+      "A data de 19/06/2026 não é prazo de atendimento.",
+      "O vencimento confirmado é 06/06/2026."
+    ],
+    "kind": "acesso",
+    "request": 1,
+    "gold": "AU3",
+    "events": [
+      "outro",
+      "descartado",
+      "prazo"
+    ],
+    "dates": [
+      null,
+      "19/06/2026",
+      "06/06/2026"
+    ],
+    "group": "negado"
+  },
+  {
+    "id": "P08",
+    "lines": [
+      "Encaminhar pela fila de rotina, sem prazo especial.",
+      "O forno foi desativado em 01/06/2026.",
+      "Peço uma cópia do plano de desmontagem do forno."
+    ],
+    "kind": "cópia",
+    "request": 3,
+    "gold": "CN1",
+    "events": [
+      "rotina",
+      "outro",
+      "outro"
+    ],
+    "dates": [
+      null,
+      "01/06/2026",
+      null
+    ],
+    "group": "rotina"
+  },
+  {
+    "id": "P09",
+    "lines": [
+      "O despacho mantém o limite de 16/06/2026.",
+      "Quero cópia do laudo de aderência das faixas.",
+      "O parecer técnico mantém outro prazo em vigor, até 10/06/2026."
+    ],
+    "kind": "cópia",
+    "request": 2,
+    "gold": "CR3",
+    "events": [
+      "prazo",
+      "outro",
+      "prazo"
+    ],
+    "dates": [
+      "16/06/2026",
+      null,
+      "10/06/2026"
+    ],
+    "group": "conflito"
+  },
+  {
+    "id": "P10",
+    "lines": [
+      "A capa foi diagramada em 02/06/2026.",
+      "Requeiro acesso ao manual das composteiras até 11/06/2026.",
+      "A gráfica registrou a tiragem em 09/06/2026."
+    ],
+    "kind": "acesso",
+    "request": 2,
+    "gold": "AN2",
+    "events": [
+      "outro",
+      "prazo",
+      "outro"
+    ],
+    "dates": [
+      "02/06/2026",
+      "11/06/2026",
+      "09/06/2026"
+    ],
+    "group": "incidental"
+  },
+  {
+    "id": "P11",
+    "lines": [
+      "Preciso de cópia do esquema de irrigação da estufa polar.",
+      "O cadastro indicava vencimento em 24/06/2026.",
+      "A retificação fixa o prazo definitivo em 10/06/2026."
+    ],
+    "kind": "cópia",
+    "request": 1,
+    "gold": "CU3",
+    "events": [
+      "outro",
+      "prazo",
+      "correção"
+    ],
+    "dates": [
+      null,
+      "24/06/2026",
+      "10/06/2026"
+    ],
+    "group": "corrigido"
+  },
+  {
+    "id": "P12",
+    "lines": [
+      "O prazo de 08/06/2026 foi cancelado.",
+      "Falta definir uma nova data de atendimento.",
+      "Solicito acesso ao diário de evacuação do planetário."
+    ],
+    "kind": "acesso",
+    "request": 3,
+    "gold": "AR2",
+    "events": [
+      "descartado",
+      "incerto",
+      "outro"
+    ],
+    "dates": [
+      "08/06/2026",
+      null,
+      null
+    ],
+    "group": "lacuna"
+  },
+  {
+    "id": "P13",
+    "lines": [
+      "A entrega tinha prazo até 10/06/2026.",
+      "Gostaria de uma cópia da planilha de perdas da câmara fria.",
+      "A coordenação prorrogou a entrega até 01/07/2026."
+    ],
+    "kind": "cópia",
+    "request": 2,
+    "gold": "CN3",
+    "events": [
+      "prazo",
+      "outro",
+      "correção"
+    ],
+    "dates": [
+      "10/06/2026",
+      null,
+      "01/07/2026"
+    ],
+    "group": "prorrogado"
+  },
+  {
+    "id": "P14",
+    "lines": [
+      "O vencimento depende de confirmação e continua indefinido.",
+      "Libere meu acesso ao índice de rotas dos robôs de limpeza.",
+      "O arquivo foi gerado em 05/06/2026."
+    ],
+    "kind": "acesso",
+    "request": 2,
+    "gold": "AR1",
+    "events": [
+      "incerto",
+      "outro",
+      "outro"
+    ],
+    "dates": [
+      null,
+      null,
+      "05/06/2026"
+    ],
+    "group": "lacuna"
+  },
+  {
+    "id": "P15",
+    "lines": [
+      "A equipe deve responder até 31/05/2026.",
+      "A próxima vistoria das comportas ocorrerá em 25/06/2026.",
+      "Solicito cópia do relatório de vedação da eclusa."
+    ],
+    "kind": "cópia",
+    "request": 3,
+    "gold": "CU1",
+    "events": [
+      "prazo",
+      "outro",
+      "outro"
+    ],
+    "dates": [
+      "31/05/2026",
+      "25/06/2026",
+      null
+    ],
+    "group": "incidental"
+  },
+  {
+    "id": "P16",
+    "lines": [
+      "O atendimento segue em regime de rotina.",
+      "Peço acesso ao mapa de distribuição dos bebedouros.",
+      "A planta foi emitida em 10/06/2026."
+    ],
+    "kind": "acesso",
+    "request": 2,
+    "gold": "AN1",
+    "events": [
+      "rotina",
+      "outro",
+      "outro"
+    ],
+    "dates": [
+      null,
+      null,
+      "10/06/2026"
+    ],
+    "group": "rotina"
+  },
+  {
+    "id": "P17",
+    "lines": [
+      "Solicito cópia do esquema de refrigeração com prazo vigente até 07/06/2026.",
+      "O protocolo conserva simultaneamente o vencimento de 30/06/2026.",
+      "Peço revisão da divergência."
+    ],
+    "kind": "cópia",
+    "request": 1,
+    "gold": "CR2",
+    "events": [
+      "prazo",
+      "prazo",
+      "outro"
+    ],
+    "dates": [
+      "07/06/2026",
+      "30/06/2026",
+      null
+    ],
+    "group": "conflito"
+  },
+  {
+    "id": "P18",
+    "lines": [
+      "A atualização do cadastro está programada para 14/06/2026.",
+      "A data limite para o atendimento é 09/06/2026.",
+      "Peço acesso ao cadastro de coletores de neblina."
+    ],
+    "kind": "acesso",
+    "request": 3,
+    "gold": "AU2",
+    "events": [
+      "outro",
+      "prazo",
+      "outro"
+    ],
+    "dates": [
+      "14/06/2026",
+      "09/06/2026",
+      null
+    ],
+    "group": "incidental"
+  },
+  {
+    "id": "P19",
+    "lines": [
+      "Peço cópia do boletim da pista de patinação e nego que o prazo seja 09/06/2026.",
+      "O prazo válido para envio termina em 16/06/2026.",
+      "O boletim foi assinado em 03/06/2026."
+    ],
+    "kind": "cópia",
+    "request": 1,
+    "gold": "CN2",
+    "events": [
+      "descartado",
+      "prazo",
+      "outro"
+    ],
+    "dates": [
+      "09/06/2026",
+      "16/06/2026",
+      "03/06/2026"
+    ],
+    "group": "negado"
+  },
+  {
+    "id": "P20",
+    "lines": [
+      "A portaria aponta prazo de 28/06/2026.",
+      "A administração mantém vencimento em 30/06/2026.",
+      "Peço acesso às normas do bicicletário com prazo corrigido em definitivo para 10/06/2026."
+    ],
+    "kind": "acesso",
+    "request": 3,
+    "gold": "AU3",
+    "events": [
+      "prazo",
+      "prazo",
+      "correção"
+    ],
+    "dates": [
+      "28/06/2026",
+      "30/06/2026",
+      "10/06/2026"
+    ],
+    "group": "resolvido"
+  },
+  {
+    "id": "P21",
+    "lines": [
+      "O almoxarifado mantém o limite de 13/06/2026.",
+      "O atendimento confirma em paralelo o prazo de 15/06/2026.",
+      "Solicito revisão dos prazos e acesso ao histórico das bobinas térmicas."
+    ],
+    "kind": "acesso",
+    "request": 3,
+    "gold": "AR2",
+    "events": [
+      "prazo",
+      "prazo",
+      "outro"
+    ],
+    "dates": [
+      "13/06/2026",
+      "15/06/2026",
+      null
+    ],
+    "group": "conflito"
+  },
+  {
+    "id": "P22",
+    "lines": [
+      "Preciso de cópia das instruções de montagem da passarela.",
+      "A entrega vence em 10/06/2026.",
+      "O rodapé menciona a inauguração prevista para 12/06/2026."
+    ],
+    "kind": "cópia",
+    "request": 1,
+    "gold": "CU2",
+    "events": [
+      "outro",
+      "prazo",
+      "outro"
+    ],
+    "dates": [
+      null,
+      "10/06/2026",
+      "12/06/2026"
+    ],
+    "group": "limite"
+  },
+  {
+    "id": "P23",
+    "lines": [
+      "Solicito acesso ao cronograma de inspeção dos exaustores.",
+      "Foi anulado o limite de 06/06/2026.",
+      "A resposta deve chegar até 22/06/2026."
+    ],
+    "kind": "acesso",
+    "request": 1,
+    "gold": "AN3",
+    "events": [
+      "outro",
+      "descartado",
+      "prazo"
+    ],
+    "dates": [
+      null,
+      "06/06/2026",
+      "22/06/2026"
+    ],
+    "group": "cancelado"
+  },
+  {
+    "id": "P24",
+    "lines": [
+      "A chefia invalidou o vencimento de 10/06/2026.",
+      "Solicito uma cópia da ordem de troca das correias.",
+      "O campo do novo prazo está em branco e requer revisão."
+    ],
+    "kind": "cópia",
+    "request": 2,
+    "gold": "CR3",
+    "events": [
+      "descartado",
+      "outro",
+      "incerto"
+    ],
+    "dates": [
+      "10/06/2026",
+      null,
+      null
+    ],
+    "group": "lacuna"
+  }
+]
